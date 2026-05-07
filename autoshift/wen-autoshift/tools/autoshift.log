@@ -1,0 +1,179 @@
+[autoshift] 2026/04/15 13:57:15.209470 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/15 13:57:15.209990 steady mode=work now=13:57:15 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 13:57:15.378290 started F:\slow_sw\ai\ccswitch\cc-switch.exe pid=16308
+[autoshift] 2026/04/15 13:57:15.474633 started F:\slow_sw\tools\Proxifier\Proxifier.exe pid=5676
+[autoshift] 2026/04/15 13:57:45.210723 steady mode=work now=13:57:45 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 13:58:15.210417 steady mode=work now=13:58:15 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 13:58:45.210173 steady mode=work now=13:58:45 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 13:59:15.210250 steady mode=work now=13:59:15 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 13:59:45.210754 steady mode=work now=13:59:45 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 14:00:15.210078 steady mode=work now=14:00:15 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 14:00:45.210109 steady mode=work now=14:00:45 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 14:01:15.210513 steady mode=work now=14:01:15 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:32:43.054847 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/15 15:32:43.063190 steady mode=work now=15:32:43 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:32:43.509694 started F:\slow_sw\ai\ccswitch\cc-switch.exe pid=23168
+[autoshift] 2026/04/15 15:32:44.549548 started F:\slow_sw\tools\Proxifier\Proxifier.exe pid=3096
+[autoshift] 2026/04/15 15:43:16.936516 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/15 15:43:16.937035 steady mode=work now=15:43:16 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:43:46.937522 steady mode=work now=15:43:46 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:44:16.937672 steady mode=work now=15:44:16 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:44:46.937532 steady mode=work now=15:44:46 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:45:16.937513 steady mode=work now=15:45:16 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:45:46.937519 steady mode=work now=15:45:46 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:46:16.937583 steady mode=work now=15:46:16 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:46:46.937369 steady mode=work now=15:46:46 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:47:16.937482 steady mode=work now=15:47:16 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:47:46.937471 steady mode=work now=15:47:46 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:48:16.937863 steady mode=work now=15:48:16 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:48:46.937626 steady mode=work now=15:48:46 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:49:16.937866 steady mode=work now=15:49:16 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:49:46.937101 steady mode=work now=15:49:46 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:50:16.937614 steady mode=work now=15:50:16 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:50:46.937565 steady mode=work now=15:50:46 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:51:16.937053 steady mode=work now=15:51:16 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 15:51:46.937420 steady mode=work now=15:51:46 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/15 16:21:00.563419 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/15 16:21:00.563419 steady mode=work now=16:21:00 next_switch=2026-04-15 17:30:00
+[autoshift] 2026/04/16 14:56:21.372779 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 14:56:21.373878 control panel ready: http://127.0.0.1:2407 (config=tools\config.json wizard=tools\config-wizard.html)
+[autoshift] 2026/04/16 14:56:21.373878 steady mode=work now=14:56:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 14:56:41.496149 api/config GET request
+[autoshift] 2026/04/16 14:56:41.496149 api/config GET ok: path=tools\config.json bytes=12215
+[autoshift] 2026/04/16 14:56:41.498174 api/config POST request
+[autoshift] 2026/04/16 14:56:41.509813 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 14:56:41.509813 steady mode=work now=14:56:41 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 14:56:41.829541 api/config POST ok: path=tools\config.json bytes=12215
+[autoshift] 2026/04/16 14:56:43.432466 api/config POST request
+[autoshift] 2026/04/16 14:56:43.445638 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 14:56:43.445638 steady mode=work now=14:56:43 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 14:56:43.738721 api/config POST ok: path=tools\config.json bytes=12215
+[autoshift] 2026/04/16 14:56:51.374805 steady mode=work now=14:56:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 14:57:21.374230 steady mode=work now=14:57:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 14:57:51.373982 steady mode=work now=14:57:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 14:58:21.374175 steady mode=work now=14:58:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 14:58:51.374090 steady mode=work now=14:58:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 14:59:18.335979 api/config POST request
+[autoshift] 2026/04/16 14:59:18.349828 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 14:59:18.349828 steady mode=work now=14:59:18 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 14:59:18.648867 api/config POST ok: path=tools\config.json bytes=12260
+[autoshift] 2026/04/16 14:59:20.475474 api/config GET request
+[autoshift] 2026/04/16 14:59:20.475474 api/config GET ok: path=tools\config.json bytes=12260
+[autoshift] 2026/04/16 14:59:22.112144 steady mode=work now=14:59:22 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 14:59:51.374046 steady mode=work now=14:59:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:00:21.374257 steady mode=work now=15:00:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:00:51.374033 steady mode=work now=15:00:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:01:21.374228 steady mode=work now=15:01:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:01:33.792001 api/config POST request
+[autoshift] 2026/04/16 15:01:33.805986 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 15:01:33.805986 steady mode=work now=15:01:33 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:01:34.006603 started F:\slow_sw\game\steam\steam.exe pid=31900
+[autoshift] 2026/04/16 15:01:34.299999 api/config POST ok: path=tools\config.json bytes=12305
+[autoshift] 2026/04/16 15:01:36.092609 api/config GET request
+[autoshift] 2026/04/16 15:01:36.093129 api/config GET ok: path=tools\config.json bytes=12305
+[autoshift] 2026/04/16 15:01:48.159120 api/config POST request
+[autoshift] 2026/04/16 15:01:48.173217 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 15:01:48.173217 steady mode=work now=15:01:48 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:01:48.572531 api/config POST ok: path=tools\config.json bytes=12260
+[autoshift] 2026/04/16 15:01:50.241002 api/config GET request
+[autoshift] 2026/04/16 15:01:50.241002 api/config GET ok: path=tools\config.json bytes=12260
+[autoshift] 2026/04/16 15:01:51.921572 steady mode=work now=15:01:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:02:05.161358 api/config GET request
+[autoshift] 2026/04/16 15:02:05.161358 api/config GET ok: path=tools\config.json bytes=12260
+[autoshift] 2026/04/16 15:02:05.191902 api/config POST request
+[autoshift] 2026/04/16 15:02:06.430873 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 15:02:06.430873 steady mode=work now=15:02:06 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:02:06.816529 api/config POST ok: path=tools\config.json bytes=12178
+[autoshift] 2026/04/16 15:02:08.430867 api/config GET request
+[autoshift] 2026/04/16 15:02:08.430867 api/config GET ok: path=tools\config.json bytes=12178
+[autoshift] 2026/04/16 15:02:21.374270 steady mode=work now=15:02:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:02:51.374194 steady mode=work now=15:02:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:03:21.374126 steady mode=work now=15:03:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:03:51.374177 steady mode=work now=15:03:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:04:21.374383 steady mode=work now=15:04:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:04:51.374388 steady mode=work now=15:04:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:05:21.374070 steady mode=work now=15:05:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:05:51.374019 steady mode=work now=15:05:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:06:21.374203 steady mode=work now=15:06:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:06:51.373981 steady mode=work now=15:06:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:07:21.374538 steady mode=work now=15:07:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:07:51.374036 steady mode=work now=15:07:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:08:21.374097 steady mode=work now=15:08:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:08:51.374191 steady mode=work now=15:08:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:09:21.374329 steady mode=work now=15:09:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:09:51.373965 steady mode=work now=15:09:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:10:21.374404 steady mode=work now=15:10:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:10:51.374050 steady mode=work now=15:10:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:11:21.374527 steady mode=work now=15:11:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:11:51.374500 steady mode=work now=15:11:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:12:21.374128 steady mode=work now=15:12:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:12:51.374513 steady mode=work now=15:12:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:13:21.374478 steady mode=work now=15:13:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:13:51.374161 steady mode=work now=15:13:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:14:21.374233 steady mode=work now=15:14:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:14:51.374410 steady mode=work now=15:14:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:15:21.374241 steady mode=work now=15:15:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:15:51.374182 steady mode=work now=15:15:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:16:21.374427 steady mode=work now=15:16:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:16:51.374338 steady mode=work now=15:16:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:17:21.373931 steady mode=work now=15:17:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:17:44.560236 api/config POST request
+[autoshift] 2026/04/16 15:17:46.162492 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 15:17:46.162492 steady mode=work now=15:17:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:17:46.482225 api/config POST ok: path=tools\config.json bytes=12260
+[autoshift] 2026/04/16 15:17:48.189936 api/config GET request
+[autoshift] 2026/04/16 15:17:48.189936 api/config GET ok: path=tools\config.json bytes=12260
+[autoshift] 2026/04/16 15:17:51.374615 steady mode=work now=15:17:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:17:59.835193 api/config GET request
+[autoshift] 2026/04/16 15:17:59.835193 api/config GET ok: path=tools\config.json bytes=12260
+[autoshift] 2026/04/16 15:18:21.374424 steady mode=work now=15:18:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:18:51.374063 steady mode=work now=15:18:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:19:21.374460 steady mode=work now=15:19:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:19:51.374185 steady mode=work now=15:19:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:19:57.400334 api/config GET request
+[autoshift] 2026/04/16 15:19:57.401341 api/config GET ok: path=tools\config.json bytes=12260
+[autoshift] 2026/04/16 15:20:05.552617 api/config POST request
+[autoshift] 2026/04/16 15:20:05.565961 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 15:20:05.565961 steady mode=work now=15:20:05 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:20:05.860880 api/config POST ok: path=tools\config.json bytes=12128
+[autoshift] 2026/04/16 15:20:09.301179 api/config GET request
+[autoshift] 2026/04/16 15:20:09.302435 api/config GET ok: path=tools\config.json bytes=12128
+[autoshift] 2026/04/16 15:20:21.374017 steady mode=work now=15:20:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:20:51.374289 steady mode=work now=15:20:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:21:19.326975 api/config POST request
+[autoshift] 2026/04/16 15:21:19.338731 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 15:21:19.338731 steady mode=work now=15:21:19 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:21:19.338731 api/config POST ok: path=tools\config.json bytes=12254
+[autoshift] 2026/04/16 15:21:21.179731 api/config GET request
+[autoshift] 2026/04/16 15:21:21.180935 api/config GET ok: path=tools\config.json bytes=12254
+[autoshift] 2026/04/16 15:21:22.980101 steady mode=work now=15:21:22 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:21:51.374188 steady mode=work now=15:21:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:22:21.374001 steady mode=work now=15:22:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:22:51.374313 steady mode=work now=15:22:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:23:21.374569 steady mode=work now=15:23:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:23:51.374116 steady mode=work now=15:23:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:24:21.374279 steady mode=work now=15:24:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:24:40.997033 api/config GET request
+[autoshift] 2026/04/16 15:24:40.998465 api/config GET ok: path=tools\config.json bytes=12254
+[autoshift] 2026/04/16 15:24:51.374224 steady mode=work now=15:24:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:25:21.374131 steady mode=work now=15:25:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:25:51.374014 steady mode=work now=15:25:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:25:54.248106 api/config POST request
+[autoshift] 2026/04/16 15:25:54.261524 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 15:25:54.261524 steady mode=work now=15:25:54 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:25:54.261524 api/config POST ok: path=tools\config.json bytes=12723
+[autoshift] 2026/04/16 15:25:56.066753 api/config GET request
+[autoshift] 2026/04/16 15:25:56.067274 api/config GET ok: path=tools\config.json bytes=12723
+[autoshift] 2026/04/16 15:26:21.374187 steady mode=work now=15:26:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:26:51.374221 steady mode=work now=15:26:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:27:21.374327 steady mode=work now=15:27:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:27:51.374408 steady mode=work now=15:27:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:28:21.374588 steady mode=work now=15:28:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:28:51.374510 steady mode=work now=15:28:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:29:21.374457 steady mode=work now=15:29:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:29:51.374243 steady mode=work now=15:29:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:30:21.374455 steady mode=work now=15:30:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:30:51.374607 steady mode=work now=15:30:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:31:21.373975 steady mode=work now=15:31:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:31:51.374135 steady mode=work now=15:31:51 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:32:21.373984 steady mode=work now=15:32:21 next_switch=2026-04-16 17:30:00

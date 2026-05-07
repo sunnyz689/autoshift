@@ -1,0 +1,26 @@
+{"at":"2026-04-16T10:04:06.4276659+08:00","app_name":"ccswitch","operation":"start","mode":"work","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T10:04:06.6822223+08:00","app_name":"Proxifier","operation":"start","mode":"work","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T10:04:18.1146471+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T10:05:15.9057151+08:00","app_name":"steam","operation":"stop","mode":"work","source":"manual","result":"ok","message":"steam stop ok"}
+{"at":"2026-04-16T10:05:59.6177271+08:00","app_name":"steam","operation":"stop","mode":"work","source":"manual","result":"ok","message":"steam stop ok"}
+{"at":"2026-04-16T10:07:09.288666+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T10:07:34.7854511+08:00","app_name":"ccswitch","operation":"stop","mode":"work","source":"manual","result":"ok","message":"ccswitch stop ok"}
+{"at":"2026-04-16T10:07:37.6287598+08:00","app_name":"ccswitch","operation":"start","mode":"work","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T10:09:47.0016668+08:00","app_name":"dangdang-reader","operation":"start","mode":"work","source":"manual","result":"ok","message":"dangdang-reader start ok"}
+{"at":"2026-04-16T11:06:07.0366771+08:00","app_name":"ccswitch","operation":"start","mode":"work","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T11:06:07.2513689+08:00","app_name":"Proxifier","operation":"start","mode":"work","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T14:35:26.8908995+08:00","app_name":"ccswitch","operation":"start","mode":"work","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T14:35:27.1154529+08:00","app_name":"Proxifier","operation":"start","mode":"work","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T15:34:43.3600768+08:00","app_name":"dangdang-reader","operation":"start","mode":"work","source":"manual","result":"ok","message":"dangdang-reader start ok"}
+{"at":"2026-04-16T15:35:28.8386081+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T15:46:40.7665184+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T15:58:07.1980498+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T15:58:28.7109413+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T16:01:16.0947583+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T16:17:10.8811873+08:00","app_name":"workbuddy","operation":"stop","mode":"work","source":"manual","result":"ok","message":"workbuddy stop ok"}
+{"at":"2026-04-16T16:17:23.6312911+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T16:18:03.158754+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T16:18:01.8987513+08:00","app_name":"wps","operation":"stop","mode":"work","source":"manual","result":"fail","message":"timeout waiting for wps to exit"}
+{"at":"2026-04-16T16:18:31.7825276+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T16:19:02.7570898+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T16:36:37.2797109+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}

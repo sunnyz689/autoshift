@@ -1,0 +1,166 @@
+{
+  "machine_name": "wen",
+  "log_file": ".\\autoshift.log",
+  "tick_seconds": 30,
+  "profiles": {
+    "wen": {
+      "work_start": "08:30",
+      "offwork_start": "17:30",
+      "prompt_on_active": true,
+      "prompt_timeout_seconds": 60,
+      "snooze_minutes": 15,
+      "startup_stagger_seconds": 120,
+      "health_check_seconds": 60,
+      "work_mode": {
+        "name": "work",
+        "actions": [
+          {
+            "name": "workbuddy-gate",
+            "kind": "gate",
+            "enabled": true,
+            "process_name": "workbuddy",
+            "gate_message": "workbuddy 是否已经完成签到？OK=继续关闭，Cancel=推迟15分钟。"
+          },
+          {
+            "name": "workbuddy",
+            "kind": "save_stop",
+            "enabled": true,
+            "process_name": "workbuddy",
+            "save_before_stop": true
+          },
+          {
+            "name": "onedrive",
+            "kind": "stop",
+            "enabled": true,
+            "process_name": "OneDrive"
+          },
+          {
+            "name": "qclaw",
+            "kind": "stop",
+            "enabled": true,
+            "process_name": "qclaw"
+          },
+          {
+            "name": "steam",
+            "kind": "start",
+            "enabled": false,
+            "exec_path": "F:\\slow_sw\\game\\steam\\steam.exe",
+            "process_name": "steam",
+            "delay_seconds": 0
+          },
+          {
+            "name": "steam",
+            "kind": "stop",
+            "enabled": true,
+            "process_name": "steam"
+          },
+          {
+            "name": "steamwebhelper",
+            "kind": "stop",
+            "enabled": true,
+            "process_name": "steamwebhelper"
+          },
+          {
+            "name": "steamservice",
+            "kind": "stop",
+            "enabled": true,
+            "process_name": "steamservice"
+          },
+          {
+            "name": "shadowbot",
+            "kind": "stop",
+            "enabled": true,
+            "process_name": "影刀"
+          },
+          {
+            "name": "dangdang-reader",
+            "kind": "stop",
+            "enabled": true,
+            "process_name": "当当云阅读"
+          },
+          {
+            "name": "vscode",
+            "kind": "start",
+            "start_policy": "keep_running",
+            "enabled": true,
+            "exec_path": "%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe",
+            "process_name": "Code",
+            "delay_seconds": 0
+          },
+          {
+            "name": "ccswitch",
+            "kind": "start",
+            "start_policy": "keep_running",
+            "enabled": false,
+            "exec_path": "",
+            "process_name": "ccswitch",
+            "delay_seconds": 120
+          }
+        ]
+      },
+      "offwork_mode": {
+        "name": "offwork",
+        "actions": [
+          {
+            "name": "vscode",
+            "kind": "save_stop",
+            "enabled": true,
+            "process_name": "Code",
+            "save_before_stop": true
+          },
+          {
+            "name": "ccswitch",
+            "kind": "stop",
+            "enabled": false,
+            "process_name": "ccswitch"
+          },
+          {
+            "name": "onedrive",
+            "kind": "start",
+            "start_policy": "keep_running",
+            "enabled": true,
+            "exec_path": "%LOCALAPPDATA%\\Microsoft\\OneDrive\\OneDrive.exe",
+            "process_name": "OneDrive",
+            "delay_seconds": 0
+          },
+          {
+            "name": "workbuddy",
+            "kind": "start",
+            "start_policy": "start_once",
+            "enabled": false,
+            "exec_path": "",
+            "process_name": "workbuddy",
+            "delay_seconds": 120
+          },
+          {
+            "name": "shadowbot",
+            "kind": "start",
+            "start_policy": "keep_running",
+            "enabled": false,
+            "exec_path": "",
+            "process_name": "影刀",
+            "delay_seconds": 240
+          },
+          {
+            "name": "qclaw",
+            "kind": "start",
+            "start_policy": "keep_running",
+            "enabled": false,
+            "exec_path": "",
+            "process_name": "qclaw",
+            "delay_seconds": 360
+          },
+          {
+            "name": "dangdang-reader",
+            "kind": "start",
+            "start_policy": "keep_running",
+            "enabled": false,
+            "exec_path": "",
+            "process_name": "当当云阅读",
+            "delay_seconds": 480
+          }
+        ]
+      }
+    }
+  }
+}

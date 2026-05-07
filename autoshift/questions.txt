@@ -1,0 +1,8 @@
+# Phase 2 Clarifications
+
+To proceed with the Web Management Panel and Auto-startup logic, please clarify:
+
+1. **Authentication**: Should the web panel have a password? (Currently planning for no password, local network only).
+2. **Access**: Should it listen on all network interfaces (allowing phone access) or just `localhost`?
+3. **Port**: Is port `8080` acceptable?
+4. **Style**: Any specific color preferences for the "Premium Dark Mode" (e.g., Purple/Cyan neon, or Sleek Slate/Blue)?

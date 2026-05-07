@@ -1,0 +1,1320 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutoShift Config Wizard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f1e8;
+      --paper: #fffef8;
+      --ink: #1e2a28;
+      --muted: #5d6a67;
+      --accent: #0f766e;
+      --accent-2: #d97706;
+      --line: #d7d0be;
+      --warn: #a8550f;
+      --danger: #b42318;
+      --shadow: 0 12px 40px rgba(30, 42, 40, 0.12);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(circle at 90% 10%, rgba(217, 119, 6, 0.14), transparent 36%),
+        radial-gradient(circle at 10% 0%, rgba(15, 118, 110, 0.12), transparent 30%),
+        linear-gradient(145deg, #f7f4eb 0%, #ece7d8 100%);
+      min-height: 100vh;
+    }
+
+    .guide-fab {
+      position: fixed;
+      top: 14px;
+      right: 14px;
+      z-index: 40;
+      border-radius: 999px;
+      padding: 9px 14px;
+      background: linear-gradient(135deg, #0f766e, #0e9388);
+      color: #fff;
+      box-shadow: 0 8px 22px rgba(15, 118, 110, 0.35);
+    }
+
+    .layout {
+      width: min(1200px, 94vw);
+      margin: 24px auto 32px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .hero {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      border-radius: calc(var(--radius) + 6px);
+      padding: 18px 20px;
+      display: grid;
+      gap: 10px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      right: -80px;
+      top: -100px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(15, 118, 110, 0.14), transparent 70%);
+      pointer-events: none;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(26px, 4vw, 42px);
+      line-height: 1.05;
+      letter-spacing: 0.5px;
+      font-weight: 900;
+    }
+
+    .sub {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      border: 1px dashed #9ca6a3;
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 12px;
+      color: #34423f;
+      background: rgba(255, 255, 255, 0.68);
+    }
+
+    .panel {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 14px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    label {
+      display: grid;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      border: 1px solid #b9b39f;
+      background: #fffdf6;
+      border-radius: 10px;
+      padding: 9px 10px;
+      font-size: 14px;
+      color: var(--ink);
+      outline: none;
+      transition: box-shadow 0.2s, border-color 0.2s;
+      font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    }
+
+    textarea, .mono {
+      font-family: "IBM Plex Mono", Consolas, monospace;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.18);
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    button {
+      border: 1px solid transparent;
+      border-radius: 10px;
+      padding: 8px 12px;
+      background: #f8f4ea;
+      color: var(--ink);
+      cursor: pointer;
+      font-weight: 600;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    button:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(0,0,0,0.08); }
+
+    .btn-accent {
+      background: linear-gradient(135deg, #0f766e, #0e9388);
+      color: #fff;
+    }
+
+    .btn-warn {
+      background: linear-gradient(135deg, #c16514, #d97706);
+      color: #fff;
+    }
+
+    .btn-outline {
+      border-color: #9ca6a3;
+      background: #fffdf6;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+
+    .app-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      table-layout: fixed;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .app-table th {
+      text-align: left;
+      background: #ece6d4;
+      color: #37423f;
+      font-size: 12px;
+      padding: 8px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .app-table td {
+      border-bottom: 1px solid #ebe5d4;
+      padding: 6px;
+      vertical-align: top;
+      background: #fffef8;
+    }
+
+    .app-table tr:last-child td { border-bottom: none; }
+
+    .app-table input, .app-table select {
+      padding: 7px 8px;
+      font-size: 12px;
+      border-radius: 8px;
+    }
+
+    .hint {
+      font-size: 12px;
+      color: #586662;
+      line-height: 1.5;
+    }
+
+    .status {
+      font-size: 13px;
+      color: #354542;
+      background: #edf7f5;
+      border: 1px solid #b9dfda;
+      padding: 8px 10px;
+      border-radius: 10px;
+    }
+
+    .status.warn {
+      background: #fff7ed;
+      border-color: #f5cc9a;
+      color: var(--warn);
+    }
+
+    .banner {
+      display: grid;
+      gap: 6px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid #c7d2fe;
+      background: #eef2ff;
+      color: #1e3a8a;
+      font-size: 13px;
+    }
+
+    .banner strong {
+      font-weight: 800;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .badge.ok { background: #dcfce7; color: #166534; }
+    .badge.off { background: #fee2e2; color: #991b1b; }
+    .badge.unknown { background: #e5e7eb; color: #374151; }
+
+    .mini-btn {
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+    }
+
+    .history-list {
+      display: grid;
+      gap: 8px;
+    }
+
+    .history-columns {
+      align-items: start;
+    }
+
+    .history-item {
+      display: grid;
+      grid-template-columns: 150px 1fr 90px 1fr;
+      gap: 8px;
+      align-items: start;
+      padding: 10px 12px;
+      border: 1px solid #ddd6c3;
+      border-radius: 10px;
+      background: #fffdf6;
+      font-size: 13px;
+    }
+
+    .history-item .stamp {
+      color: var(--muted);
+      font-family: "IBM Plex Mono", Consolas, monospace;
+      font-size: 12px;
+    }
+
+    .history-item .result.ok { color: #166534; font-weight: 700; }
+    .history-item .result.fail { color: #991b1b; font-weight: 700; }
+    .history-item .result.skip { color: #a16207; font-weight: 700; }
+
+    dialog {
+      width: min(880px, 94vw);
+      max-height: 92vh;
+      border: none;
+      border-radius: 16px;
+      padding: 0;
+      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.25);
+      overflow: hidden;
+    }
+
+    dialog::backdrop { background: rgba(20, 24, 24, 0.52); backdrop-filter: blur(2px); }
+
+    .modal {
+      background: #fffef8;
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      min-height: 420px;
+      height: min(720px, 86vh);
+    }
+
+    .modal-nav {
+      background: linear-gradient(180deg, #1f3b37, #2a4f49);
+      color: #e9f3f1;
+      padding: 14px;
+      display: grid;
+      gap: 8px;
+      align-content: start;
+    }
+
+    .modal-nav button {
+      text-align: left;
+      background: rgba(255,255,255,0.08);
+      color: #e9f3f1;
+      border: 1px solid rgba(255,255,255,0.22);
+      font-weight: 500;
+    }
+
+    .modal-nav button.active {
+      background: #f5d08b;
+      color: #2b342f;
+      border-color: #f5d08b;
+    }
+
+    .modal-main {
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-height: 0;
+      overflow: hidden;
+      min-width: 0;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      position: sticky;
+      top: 0;
+      background: #fffef8;
+      z-index: 1;
+      padding-bottom: 2px;
+    }
+
+    .modal-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .icon-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid #b8c2bf;
+      background: #fff;
+      font-size: 20px;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+    }
+
+    .modal-scroll {
+      flex: 1;
+      overflow: auto;
+      overflow-x: hidden;
+      min-height: 0;
+      min-width: 0;
+      display: grid;
+      gap: 10px;
+      padding-right: 4px;
+      padding-bottom: 6px;
+    }
+
+    .step {
+      border: 1px solid #d8d2c1;
+      border-left: 4px solid #0f766e;
+      border-radius: 10px;
+      background: #fffdf6;
+      padding: 9px 10px;
+      min-width: 0;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      line-height: 1.6;
+    }
+
+    .code-sample {
+      position: relative;
+      margin-top: 6px;
+    }
+
+    .code-copy-btn {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      z-index: 1;
+      padding: 5px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      background: rgba(245, 208, 139, 0.96);
+      color: #2b342f;
+      border: 1px solid rgba(43, 52, 47, 0.18);
+    }
+
+    .step-title {
+      margin: 0 0 4px;
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    pre {
+      margin: 6px 0 0;
+      padding: 8px;
+      border-radius: 8px;
+      background: #1f2422;
+      color: #e8f0ee;
+      font-family: "IBM Plex Mono", Consolas, monospace;
+      font-size: 12px;
+      overflow: auto;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+      position: sticky;
+      bottom: 0;
+      background: #fffef8;
+      padding-top: 6px;
+      padding-bottom: 4px;
+      border-top: 1px solid #e7e1cf;
+    }
+
+    .danger-text { color: var(--danger); font-size: 12px; }
+
+    @media (max-width: 980px) {
+      .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .modal { grid-template-columns: 1fr; }
+      .modal-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .modal-nav button { text-align: center; }
+      .app-table { display: block; overflow-x: auto; }
+      .modal { height: min(88vh, 760px); }
+    }
+  </style>
+</head>
+<body>
+  <button class="guide-fab" id="openGuideTopBtn" type="button">教学</button>
+
+  <main class="layout">
+    <section class="hero">
+      <h1>AutoShift 配置收集器</h1>
+      <div class="sub">这页专门帮你生成 wen 的 config.json：填表、导入、导出，不用手改 JSON。右上角的教学弹窗会告诉你怎么找每个软件的路径和进程名。</div>
+      <div class="pill-row">
+        <span class="pill">配置驱动</span>
+        <span class="pill">支持导入现有 config.json</span>
+        <span class="pill">一键导出</span>
+        <span class="pill">弹窗教学</span>
+      </div>
+      <div class="toolbar">
+        <button class="btn-warn" id="openGuideBtn">怎么找路径和进程名</button>
+        <button class="btn-accent" id="loadRuntimeBtn">读取当前运行配置</button>
+        <span id="currentRuntimePathInline" class="pill">当前文件：未知</span>
+        <button class="btn-accent" id="saveRuntimeBtn">保存到当前配置并立即生效</button>
+        <label class="btn-outline" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
+          导入现有 config.json
+          <input id="importFile" type="file" accept="application/json,.json" style="display:none;">
+        </label>
+        <button class="btn-outline" id="resetBtn">重置为默认模板</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+        <h2 class="section-title">运行状态面板</h2>
+        <button id="refreshStateBtn" class="btn-outline">刷新状态</button>
+      </div>
+      <div class="banner">
+        <div><strong>连接状态：</strong><span id="backendMode">未连接</span></div>
+        <div><strong>当前配置文件：</strong><span id="currentConfigPath">未知</span></div>
+      </div>
+      <div class="grid-3">
+        <div class="status"><strong>当前模式：</strong><span id="liveMode">未知</span></div>
+        <div class="status"><strong>Profile：</strong><span id="liveProfile">未知</span></div>
+        <div class="status"><strong>今日日期：</strong><span id="liveDate">未知</span></div>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div class="hint" style="margin-bottom:6px;">今天在上班模式已启动的软件</div>
+          <textarea id="liveWorkStarts" rows="5" class="mono" readonly></textarea>
+        </div>
+        <div>
+          <div class="hint" style="margin-bottom:6px;">今天在下班模式已启动的软件</div>
+          <textarea id="liveOffStarts" rows="5" class="mono" readonly></textarea>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+        <h2 class="section-title">手动矫正模式</h2>
+        <button id="refreshManualBtn" class="btn-outline">刷新软件状态</button>
+      </div>
+      <div class="hint">这里可以对单个软件随时补开一次或补关一次。状态列显示该进程当前是否启动中，操作记录会写入当天历史。</div>
+      <table class="app-table" id="manualTable">
+        <thead>
+          <tr>
+            <th style="width:16%">软件</th>
+            <th style="width:16%">进程</th>
+            <th style="width:14%">当前状态</th>
+            <th style="width:16%">再开启一次</th>
+            <th style="width:16%">再关闭一次</th>
+            <th style="width:22%">备注</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+        <h2 class="section-title">当天操作历史</h2>
+      </div>
+      <div class="grid-2 history-columns">
+        <div>
+          <div class="hint" style="margin-bottom:6px;">手动操作历史</div>
+          <div id="manualHistory" class="history-list"></div>
+        </div>
+        <div>
+          <div class="hint" style="margin-bottom:6px;">自动操作历史</div>
+          <div id="operationHistory" class="history-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 class="section-title">基础设置</h2>
+      <div class="grid-3">
+        <label>机器名
+          <input id="machineName" value="wen">
+        </label>
+        <label>日志文件
+          <input id="logFile" value=".\\autoshift.log">
+        </label>
+        <label>Profile 名称
+          <input id="profileName" value="wen">
+        </label>
+        <label>扫描间隔 (秒)
+          <input id="tickSeconds" type="number" min="5" value="30">
+        </label>
+      </div>
+      <div class="grid-3">
+        <label>上班开始时间
+          <input id="workStart" type="time" value="08:30">
+        </label>
+        <label>下班开始时间
+          <input id="offWorkStart" type="time" value="17:30">
+        </label>
+        <label>每次延期 (分钟)
+          <input id="snoozeMinutes" type="number" min="1" value="15">
+        </label>
+      </div>
+      <div class="grid-3">
+        <label>提示超时 (秒)
+          <input id="promptTimeout" type="number" min="5" value="60">
+        </label>
+        <label>启动间隔参考 (秒)
+          <input id="staggerSeconds" type="number" min="0" value="120">
+        </label>
+        <label>健康检查间隔 (秒)
+          <input id="healthSeconds" type="number" min="10" value="60">
+        </label>
+      </div>
+      <label style="display:flex;align-items:center;gap:8px;">
+        <input id="promptOnActive" type="checkbox" checked style="width:auto;">
+        用户活跃时弹确认框
+      </label>
+    </section>
+
+    <section class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+        <h2 class="section-title">Work Mode 动作 (上班态)</h2>
+        <button id="addWorkAction" class="btn-outline">新增动作</button>
+      </div>
+      <table class="app-table" id="workTable">
+        <thead>
+          <tr>
+            <th style="width:12%">name</th>
+            <th style="width:10%">kind</th>
+            <th style="width:11%">process</th>
+            <th style="width:23%">exec_path</th>
+            <th style="width:10%">start_policy</th>
+            <th style="width:8%">delay</th>
+            <th style="width:8%">enabled</th>
+            <th style="width:16%">gate_message</th>
+            <th style="width:8%">操作</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <div class="hint">kind 可选：start / stop / save_stop / gate / noop。start_policy：keep_running=持续保活，start_once=该时段仅启动一次（适合签到类）。</div>
+    </section>
+
+    <section class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+        <h2 class="section-title">OffWork Mode 动作 (下班态)</h2>
+        <button id="addOffAction" class="btn-outline">新增动作</button>
+      </div>
+      <table class="app-table" id="offTable">
+        <thead>
+          <tr>
+            <th style="width:12%">name</th>
+            <th style="width:10%">kind</th>
+            <th style="width:11%">process</th>
+            <th style="width:23%">exec_path</th>
+            <th style="width:10%">start_policy</th>
+            <th style="width:8%">delay</th>
+            <th style="width:8%">enabled</th>
+            <th style="width:16%">gate_message</th>
+            <th style="width:8%">操作</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+        <h2 class="section-title">生成结果</h2>
+        <div class="toolbar">
+          <button class="btn-accent" id="generateBtn">生成 JSON</button>
+          <button class="btn-outline" id="copyBtn">复制到剪贴板</button>
+          <button class="btn-outline" id="downloadBtn">下载 config.json</button>
+        </div>
+      </div>
+      <textarea id="output" rows="18" class="mono"></textarea>
+      <div id="status" class="status">准备就绪。先点“生成 JSON”。</div>
+      <div class="danger-text">提示：若由托盘程序打开本页，可直接保存到当前 config 并立即生效；浏览器单独打开时仅本地生成 JSON。</div>
+    </section>
+  </main>
+
+  <dialog id="guideModal">
+    <div class="modal">
+      <aside class="modal-nav">
+        <h3 style="margin:0 0 4px;font-size:14px;">查找教学</h3>
+        <button data-tab="path" class="active">1) 找 exe 路径</button>
+        <button data-tab="process">2) 找进程名</button>
+        <button data-tab="verify">3) 校验后填回页面</button>
+      </aside>
+      <section class="modal-main">
+        <div class="modal-head">
+          <h4 class="modal-title">路径与进程名查找教学</h4>
+          <button id="closeGuideTopBtn" class="icon-close" type="button" aria-label="关闭教学">×</button>
+        </div>
+
+        <div class="modal-scroll">
+          <div data-pane="path">
+            <div class="step">
+              <p class="step-title">方法 A：任务管理器定位文件</p>
+              打开软件后，按 Ctrl+Shift+Esc 打开任务管理器，在“详细信息”页右键进程，点“打开文件所在的位置”。
+            </div>
+            <div class="step">
+              <p class="step-title">方法 B：开始菜单快捷方式反查</p>
+              右键开始菜单里的应用图标，选择“更多 -> 打开文件位置”，再右键快捷方式看“目标”。
+            </div>
+            <div class="step">
+              <p class="step-title">方法 C：PowerShell 快速查常见路径</p>
+              <div class="code-sample">
+                <button class="code-copy-btn" type="button" data-copy-target="cmd-path">复制</button>
+                <pre id="cmd-path">Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter *.exe | Select-Object -First 30 FullName</pre>
+              </div>
+            </div>
+          </div>
+
+          <div data-pane="process" hidden>
+            <div class="step">
+              <p class="step-title">命令 1：按关键词搜索进程</p>
+              <div class="code-sample">
+                <button class="code-copy-btn" type="button" data-copy-target="cmd-process-1">复制</button>
+                <pre id="cmd-process-1">Get-Process | Where-Object { $_.ProcessName -match "one|code|work|qc|shadow|reader" } | Select-Object ProcessName, Id</pre>
+              </div>
+            </div>
+            <div class="step">
+              <p class="step-title">命令 2：看完整可执行路径</p>
+              <div class="code-sample">
+                <button class="code-copy-btn" type="button" data-copy-target="cmd-process-2">复制</button>
+                <pre id="cmd-process-2">Get-CimInstance Win32_Process | Where-Object { $_.Name -match "Code|OneDrive|workbuddy|qclaw" } | Select-Object Name, ExecutablePath</pre>
+              </div>
+            </div>
+            <div class="step">
+              <p class="step-title">填配置时的对应关系</p>
+              看到 Name = Code.exe，则 process_name 填 Code；exec_path 填完整路径，例如 C:\\Users\\...\\Code.exe。
+            </div>
+          </div>
+
+          <div data-pane="verify" hidden>
+            <div class="step">
+              <p class="step-title">校验 1：先开目标软件再执行命令</p>
+              如果进程没开，命令看不到结果，容易填错。
+            </div>
+            <div class="step">
+              <p class="step-title">校验 2：检查 start 动作</p>
+              start 动作必须有 exec_path；stop/save_stop 动作用 process_name 即可。
+            </div>
+            <div class="step">
+              <p class="step-title">校验 3：先单次运行</p>
+              保存 config.json 后，先运行一次：
+              <div class="code-sample">
+                <button class="code-copy-btn" type="button" data-copy-target="cmd-run-once">复制</button>
+                <pre id="cmd-run-once">go run . -config config.json -once</pre>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button class="btn-accent" id="closeGuideBtn" type="button">我明白了</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </dialog>
+
+  <script>
+    const KIND_OPTIONS = ["start", "stop", "save_stop", "gate", "noop"];
+    const START_POLICY_OPTIONS = ["keep_running", "start_once"];
+
+    const DEFAULT_WORK_ACTIONS = [
+      { name: "workbuddy-gate", kind: "gate", start_policy: "", process_name: "workbuddy", exec_path: "", delay_seconds: 0, enabled: true, gate_message: "workbuddy 是否已经完成签到？OK=继续关闭，Cancel=推迟15分钟。" },
+      { name: "workbuddy", kind: "save_stop", start_policy: "", process_name: "workbuddy", exec_path: "", delay_seconds: 0, enabled: true, gate_message: "" },
+      { name: "onedrive", kind: "stop", start_policy: "", process_name: "OneDrive", exec_path: "", delay_seconds: 0, enabled: true, gate_message: "" },
+      { name: "qclaw", kind: "stop", start_policy: "", process_name: "qclaw", exec_path: "", delay_seconds: 0, enabled: true, gate_message: "" },
+      { name: "steam", kind: "start", start_policy: "keep_running", process_name: "steam", exec_path: "F:\\slow_sw\\game\\steam\\steam.exe", delay_seconds: 0, enabled: false, gate_message: "" },
+      { name: "shadowbot", kind: "stop", start_policy: "", process_name: "ShadowBot.Shell", exec_path: "F:\\slow_sw\\auto\\yingdao\\shadowbot-6.0.30\\ShadowBot.Shell.exe", delay_seconds: 0, enabled: true, gate_message: "" },
+      { name: "dangdang-reader", kind: "stop", start_policy: "", process_name: "", exec_path: "", delay_seconds: 0, enabled: true, gate_message: "" },
+      { name: "vscode", kind: "start", start_policy: "keep_running", process_name: "Code", exec_path: "%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe", delay_seconds: 0, enabled: true, gate_message: "" },
+      { name: "ccswitch", kind: "start", start_policy: "keep_running", process_name: "ccswitch", exec_path: "", delay_seconds: 120, enabled: false, gate_message: "" }
+    ];
+
+    const DEFAULT_OFF_ACTIONS = [
+      { name: "vscode", kind: "save_stop", start_policy: "", process_name: "Code", exec_path: "", delay_seconds: 0, enabled: true, gate_message: "" },
+      { name: "ccswitch", kind: "stop", start_policy: "", process_name: "ccswitch", exec_path: "", delay_seconds: 0, enabled: false, gate_message: "" },
+      { name: "onedrive", kind: "start", start_policy: "keep_running", process_name: "OneDrive", exec_path: "%LOCALAPPDATA%\\Microsoft\\OneDrive\\OneDrive.exe", delay_seconds: 0, enabled: true, gate_message: "" },
+      { name: "workbuddy", kind: "start", start_policy: "start_once", process_name: "workbuddy", exec_path: "", delay_seconds: 120, enabled: false, gate_message: "" },
+      { name: "shadowbot", kind: "start", start_policy: "keep_running", process_name: "ShadowBot.Shell", exec_path: "F:\\slow_sw\\auto\\yingdao\\shadowbot-6.0.30\\ShadowBot.Shell.exe", delay_seconds: 240, enabled: true, gate_message: "" },
+      { name: "qclaw", kind: "start", start_policy: "keep_running", process_name: "qclaw", exec_path: "", delay_seconds: 360, enabled: false, gate_message: "" },
+      { name: "dangdang-reader", kind: "start", start_policy: "keep_running", process_name: "", exec_path: "", delay_seconds: 480, enabled: false, gate_message: "" }
+    ];
+
+    const state = {
+      workActions: structuredClone(DEFAULT_WORK_ACTIONS),
+      offActions: structuredClone(DEFAULT_OFF_ACTIONS),
+      backendAvailable: false,
+      liveSnapshot: null,
+      runtimeConfig: null
+    };
+
+    const el = {
+      machineName: document.getElementById("machineName"),
+      logFile: document.getElementById("logFile"),
+      profileName: document.getElementById("profileName"),
+      tickSeconds: document.getElementById("tickSeconds"),
+      workStart: document.getElementById("workStart"),
+      offWorkStart: document.getElementById("offWorkStart"),
+      snoozeMinutes: document.getElementById("snoozeMinutes"),
+      promptTimeout: document.getElementById("promptTimeout"),
+      staggerSeconds: document.getElementById("staggerSeconds"),
+      healthSeconds: document.getElementById("healthSeconds"),
+      promptOnActive: document.getElementById("promptOnActive"),
+      workBody: document.querySelector("#workTable tbody"),
+      offBody: document.querySelector("#offTable tbody"),
+      output: document.getElementById("output"),
+      status: document.getElementById("status"),
+      guideModal: document.getElementById("guideModal"),
+      importFile: document.getElementById("importFile"),
+      liveMode: document.getElementById("liveMode"),
+      liveProfile: document.getElementById("liveProfile"),
+      liveDate: document.getElementById("liveDate"),
+      liveWorkStarts: document.getElementById("liveWorkStarts"),
+      liveOffStarts: document.getElementById("liveOffStarts"),
+      manualBody: document.querySelector("#manualTable tbody"),
+      manualHistory: document.getElementById("manualHistory"),
+      operationHistory: document.getElementById("operationHistory"),
+      backendMode: document.getElementById("backendMode"),
+      currentConfigPath: document.getElementById("currentConfigPath"),
+      currentRuntimePathInline: document.getElementById("currentRuntimePathInline")
+    };
+
+    function setStatus(text, warn = false) {
+      el.status.textContent = text;
+      el.status.classList.toggle("warn", warn);
+    }
+
+    function rowTemplate(action, idx, type) {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td><input data-field="name" value="${escapeHtml(action.name || "")}"></td>
+        <td>
+          <select data-field="kind">
+            ${KIND_OPTIONS.map(kind => `<option value="${kind}" ${action.kind === kind ? "selected" : ""}>${kind}</option>`).join("")}
+          </select>
+        </td>
+        <td><input data-field="process_name" value="${escapeHtml(action.process_name || "")}"></td>
+        <td><input class="mono" data-field="exec_path" value="${escapeHtml(action.exec_path || "")}"></td>
+        <td>
+          <select data-field="start_policy">
+            <option value="">(默认)</option>
+            ${START_POLICY_OPTIONS.map(policy => `<option value="${policy}" ${action.start_policy === policy ? "selected" : ""}>${policy}</option>`).join("")}
+          </select>
+        </td>
+        <td><input data-field="delay_seconds" type="number" min="0" value="${Number(action.delay_seconds || 0)}"></td>
+        <td style="text-align:center"><input data-field="enabled" type="checkbox" ${action.enabled ? "checked" : ""} style="width:auto;"></td>
+        <td><input data-field="gate_message" value="${escapeHtml(action.gate_message || "")}"></td>
+        <td><button data-remove="${type}:${idx}">删除</button></td>
+      `;
+
+      tr.querySelectorAll("[data-field]").forEach(input => {
+        const syncField = () => {
+          const field = input.dataset.field;
+          let value;
+          if (field === "enabled") value = input.checked;
+          else if (field === "delay_seconds") value = Number(input.value || 0);
+          else value = input.value;
+
+          if (type === "work") state.workActions[idx][field] = value;
+          if (type === "off") state.offActions[idx][field] = value;
+        };
+        input.addEventListener("input", syncField);
+        input.addEventListener("change", syncField);
+      });
+
+      tr.querySelector("[data-remove]").addEventListener("click", () => {
+        if (type === "work") state.workActions.splice(idx, 1);
+        if (type === "off") state.offActions.splice(idx, 1);
+        renderTables();
+      });
+
+      return tr;
+    }
+
+    function renderTables() {
+      el.workBody.innerHTML = "";
+      state.workActions.forEach((action, idx) => el.workBody.appendChild(rowTemplate(action, idx, "work")));
+
+      el.offBody.innerHTML = "";
+      state.offActions.forEach((action, idx) => el.offBody.appendChild(rowTemplate(action, idx, "off")));
+    }
+
+    function buildConfig() {
+      const profileName = (el.profileName.value || "wen").trim();
+      const baseConfig = state.runtimeConfig && typeof state.runtimeConfig === "object"
+        ? structuredClone(state.runtimeConfig)
+        : {};
+
+      const baseProfiles = baseConfig.profiles && typeof baseConfig.profiles === "object"
+        ? baseConfig.profiles
+        : {};
+
+      const baseProfile = baseProfiles[profileName] && typeof baseProfiles[profileName] === "object"
+        ? structuredClone(baseProfiles[profileName])
+        : {};
+
+      const profile = {
+        ...baseProfile,
+        work_start: el.workStart.value || "08:30",
+        offwork_start: el.offWorkStart.value || "17:30",
+        prompt_on_active: el.promptOnActive.checked,
+        prompt_timeout_seconds: Number(el.promptTimeout.value || 60),
+        snooze_minutes: Number(el.snoozeMinutes.value || 15),
+        startup_stagger_seconds: Number(el.staggerSeconds.value || 120),
+        health_check_seconds: Number(el.healthSeconds.value || 60),
+        work_mode: {
+          ...(baseProfile.work_mode && typeof baseProfile.work_mode === "object" ? baseProfile.work_mode : {}),
+          name: "work",
+          actions: normalizeActions(state.workActions)
+        },
+        offwork_mode: {
+          ...(baseProfile.offwork_mode && typeof baseProfile.offwork_mode === "object" ? baseProfile.offwork_mode : {}),
+          name: "offwork",
+          actions: normalizeActions(state.offActions)
+        }
+      };
+
+      return {
+        ...baseConfig,
+        machine_name: (el.machineName.value || "wen").trim(),
+        log_file: (el.logFile.value || "").trim(),
+        tick_seconds: Number(el.tickSeconds.value || 30),
+        profiles: {
+          ...baseProfiles,
+          [profileName]: profile
+        }
+      };
+    }
+
+    function normalizeActions(actions) {
+      return actions.map(action => {
+        const base = action.__raw && typeof action.__raw === "object"
+          ? structuredClone(action.__raw)
+          : {};
+        const normalized = {
+          ...base,
+          name: (action.name || "").trim(),
+          kind: action.kind || "noop",
+          process_name: (action.process_name || "").trim(),
+          exec_path: (action.exec_path || "").trim(),
+          delay_seconds: Number(action.delay_seconds || 0),
+          enabled: Boolean(action.enabled),
+          gate_message: (action.gate_message || "").trim()
+        };
+        if (normalized.kind === "start") {
+          const startPolicy = (action.start_policy || "").trim();
+          if (startPolicy) {
+            normalized.start_policy = startPolicy;
+          } else {
+            delete normalized.start_policy;
+          }
+        } else {
+          delete normalized.start_policy;
+        }
+        return normalized;
+      });
+    }
+
+    async function refreshLiveState(silent = false) {
+      try {
+        const res = await fetch("/api/state", { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const payload = await res.json();
+        const stateData = payload.state || {};
+        state.liveSnapshot = stateData;
+
+        state.backendAvailable = true;
+        el.backendMode.textContent = "已连接到托盘服务";
+        el.liveMode.textContent = stateData.current_mode || "unknown";
+        el.liveProfile.textContent = stateData.profile_name || "unknown";
+        el.liveDate.textContent = stateData.today_date || "unknown";
+        el.liveWorkStarts.value = (stateData.today_work_started || []).join("\n") || "(今日尚无记录)";
+        el.liveOffStarts.value = (stateData.today_offwork_started || []).join("\n") || "(今日尚无记录)";
+        renderManualPanel(stateData);
+        if (!silent) setStatus("已刷新运行状态。", false);
+      } catch (err) {
+        state.backendAvailable = false;
+        el.backendMode.textContent = "离线模式，仅生成本地 JSON";
+        state.liveSnapshot = null;
+        renderManualPanel(null);
+        if (!silent) {
+          setStatus("当前不是托盘内置页面，无法读取实时状态（仍可本地生成 JSON）。", true);
+        }
+      }
+    }
+
+    function renderManualPanel(stateData) {
+      const apps = stateData?.apps || [];
+      const history = stateData?.today_manual_history || [];
+      const operationHistory = (stateData?.today_operation_history || []).filter(item => String(item?.source || "").toLowerCase() === "auto");
+
+      el.manualBody.innerHTML = apps.length ? "" : `<tr><td colspan="6" class="hint">暂无可手动矫正的软件，或尚未连接到运行中的托盘服务。</td></tr>`;
+      apps.forEach(app => {
+        const tr = document.createElement("tr");
+        const statusClass = app.running ? "ok" : "off";
+        const statusText = app.running ? "运行中" : "未运行";
+        const canStart = !!app.can_start;
+        const canStop = !!app.can_stop;
+        tr.innerHTML = `
+          <td>${escapeHtml(app.name || "")}</td>
+          <td>${escapeHtml(app.process_name || "-")}</td>
+          <td><span class="badge ${statusClass}">${statusText}</span></td>
+          <td><button class="btn-accent mini-btn" data-manual-op="start" data-manual-app="${escapeHtml(app.name || "")}" ${canStart ? "" : "disabled"}>再开启一次</button></td>
+          <td><button class="btn-warn mini-btn" data-manual-op="stop" data-manual-app="${escapeHtml(app.name || "")}" ${canStop ? "" : "disabled"}>再关闭一次</button></td>
+          <td class="hint">${escapeHtml(app.start_policy ? `start_policy=${app.start_policy}` : (app.save_before_stop ? "保存后关闭" : ""))}</td>
+        `;
+        el.manualBody.appendChild(tr);
+      });
+
+      el.manualBody.querySelectorAll("[data-manual-op]").forEach(button => {
+        button.addEventListener("click", async () => {
+          await manualAction(button.dataset.manualApp, button.dataset.manualOp);
+        });
+      });
+
+      el.manualHistory.innerHTML = history.length ? "" : `<div class="hint">今天还没有手动矫正记录。</div>`;
+      history.slice().reverse().forEach(item => {
+        const row = document.createElement("div");
+        row.className = "history-item";
+        row.innerHTML = `
+          <div class="stamp">${escapeHtml(formatTimestamp(item.at))}</div>
+          <div>${escapeHtml(item.app_name || "")}</div>
+          <div class="result ${escapeHtml(item.result || "")}">${escapeHtml(item.operation || "")}</div>
+          <div>${escapeHtml(item.message || "")}</div>
+        `;
+        el.manualHistory.appendChild(row);
+      });
+
+      el.operationHistory.innerHTML = operationHistory.length ? "" : `<div class="hint">今天还没有自动操作记录。</div>`;
+      operationHistory.slice().reverse().forEach(item => {
+        const row = document.createElement("div");
+        const extra = [item.mode ? `mode=${item.mode}` : "", item.source ? `source=${item.source}` : ""].filter(Boolean).join(" | ");
+        const message = [item.message || "", extra].filter(Boolean).join(" | ");
+        row.className = "history-item";
+        row.innerHTML = `
+          <div class="stamp">${escapeHtml(formatTimestamp(item.at))}</div>
+          <div>${escapeHtml(item.app_name || "")}</div>
+          <div class="result ${escapeHtml(item.result || "")}">${escapeHtml(item.operation || "")}</div>
+          <div>${escapeHtml(message)}</div>
+        `;
+        el.operationHistory.appendChild(row);
+      });
+    }
+
+    async function manualAction(appName, operation) {
+      try {
+        setStatus(`${appName} 正在执行 ${operation}...`, false);
+        const res = await fetch("/api/manual", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ app_name: appName, operation })
+        });
+        const payload = await res.json();
+        if (!res.ok || payload.ok === false) {
+          throw new Error(payload.error || `HTTP ${res.status}`);
+        }
+        state.liveSnapshot = payload.state || state.liveSnapshot;
+        setStatus(`${appName} 已执行 ${operation}。`, false);
+        await refreshLiveState(true);
+      } catch (err) {
+        setStatus(`手动 ${operation} 失败：${err.message}`, true);
+      }
+    }
+
+    async function loadRuntimeConfig() {
+      try {
+        const res = await fetch("/api/config", { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const payload = await res.json();
+        el.currentConfigPath.textContent = payload.path || "(未知路径)";
+        el.currentRuntimePathInline.textContent = `当前文件：${payload.path || "(未知路径)"}`;
+        parseImportedConfig(JSON.stringify(payload.config || {}));
+        setStatus(`已加载运行中的配置：${payload.path || "(未知路径)"}`, false);
+      } catch (err) {
+        console.error(err);
+        setStatus("读取当前运行配置失败，请确认是从托盘打开本页。", true);
+      }
+    }
+
+    async function saveRuntimeConfig() {
+      try {
+        setStatus("正在保存并应用当前配置...", false);
+        if (!state.backendAvailable) {
+          throw new Error("当前页面未连接到托盘服务，无法写入运行中的配置");
+        }
+        const body = renderJson(true);
+        const res = await fetch("/api/config", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body
+        });
+        const payload = await res.json();
+        if (!res.ok) {
+          throw new Error(payload.error || `HTTP ${res.status}`);
+        }
+        el.currentConfigPath.textContent = payload.path || el.currentConfigPath.textContent;
+        el.currentRuntimePathInline.textContent = `当前文件：${payload.path || "(未知路径)"}`;
+        setStatus(`已写入：${payload.path || "config.json"}，并已立即生效`, false);
+        await loadRuntimeConfig();
+        await refreshLiveState(true);
+      } catch (err) {
+        console.error(err);
+        setStatus(`保存失败：${err.message}`, true);
+      }
+    }
+
+    function renderJson(silent = false) {
+      const obj = buildConfig();
+      const text = JSON.stringify(obj, null, 2);
+      el.output.value = text;
+      if (!silent) {
+        setStatus("JSON 已生成。你可以复制或下载。", false);
+      }
+      return text;
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    }
+
+    function formatTimestamp(value) {
+      if (!value) return "";
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) return String(value);
+      return date.toLocaleString("zh-CN", { hour12: false });
+    }
+
+    function addAction(type) {
+      const next = { name: "", kind: "start", start_policy: "", process_name: "", exec_path: "", delay_seconds: 0, enabled: true, gate_message: "" };
+      if (type === "work") state.workActions.push(next);
+      if (type === "off") state.offActions.push(next);
+      renderTables();
+    }
+
+    function resetDefaults() {
+      state.workActions = structuredClone(DEFAULT_WORK_ACTIONS);
+      state.offActions = structuredClone(DEFAULT_OFF_ACTIONS);
+      el.machineName.value = "wen";
+      el.logFile.value = ".\\autoshift.log";
+      el.profileName.value = "wen";
+      el.tickSeconds.value = 30;
+      el.workStart.value = "08:30";
+      el.offWorkStart.value = "17:30";
+      el.snoozeMinutes.value = 15;
+      el.promptTimeout.value = 60;
+      el.staggerSeconds.value = 120;
+      el.healthSeconds.value = 60;
+      el.promptOnActive.checked = true;
+      el.currentRuntimePathInline.textContent = `当前文件：${el.currentConfigPath.textContent || "(未知路径)"}`;
+      renderTables();
+      renderJson();
+      setStatus("已重置为默认模板。", false);
+    }
+
+    function parseImportedConfig(text) {
+      const obj = JSON.parse(text);
+      state.runtimeConfig = structuredClone(obj);
+      if (!obj.profiles || typeof obj.profiles !== "object") {
+        throw new Error("缺少 profiles 字段");
+      }
+      const profileName = Object.keys(obj.profiles)[0];
+      if (!profileName) throw new Error("profiles 为空");
+      const p = obj.profiles[profileName];
+
+      el.machineName.value = obj.machine_name || "wen";
+      el.logFile.value = obj.log_file || ".\\autoshift.log";
+      el.profileName.value = profileName;
+      el.tickSeconds.value = obj.tick_seconds ?? 30;
+      el.workStart.value = p.work_start || "08:30";
+      el.offWorkStart.value = p.offwork_start || "17:30";
+      el.promptOnActive.checked = p.prompt_on_active !== false;
+      el.promptTimeout.value = p.prompt_timeout_seconds ?? 60;
+      el.snoozeMinutes.value = p.snooze_minutes ?? 15;
+      el.staggerSeconds.value = p.startup_stagger_seconds ?? 120;
+      el.healthSeconds.value = p.health_check_seconds ?? 60;
+
+      state.workActions = (p.work_mode?.actions || []).map(mapActionFromImport);
+      state.offActions = (p.offwork_mode?.actions || []).map(mapActionFromImport);
+
+      el.currentRuntimePathInline.textContent = `当前文件：${el.currentConfigPath.textContent || "(未知路径)"}`;
+      renderTables();
+      renderJson();
+      setStatus("已导入现有 config.json。", false);
+    }
+
+    function mapActionFromImport(a) {
+      const kind = a.kind || "noop";
+      return {
+        __raw: structuredClone(a),
+        name: a.name || "",
+        kind,
+        start_policy: kind === "start" ? (a.start_policy || a.startPolicy || "") : "",
+        process_name: a.process_name || a.processName || "",
+        exec_path: a.exec_path || a.execPath || "",
+        delay_seconds: Number(a.delay_seconds ?? a.delaySeconds ?? 0),
+        enabled: a.enabled !== false,
+        gate_message: a.gate_message || a.gateMessage || ""
+      };
+    }
+
+    function downloadConfig() {
+      const text = renderJson();
+      const blob = new Blob([text], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "config.json";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      setStatus("已下载 config.json。", false);
+    }
+
+    function copyOutput() {
+      const text = renderJson();
+      navigator.clipboard.writeText(text)
+        .then(() => setStatus("已复制 JSON 到剪贴板。", false))
+        .catch(() => setStatus("复制失败，请手动复制文本框内容。", true));
+    }
+
+    function setupGuideModal() {
+      const tabButtons = document.querySelectorAll("[data-tab]");
+      const panes = document.querySelectorAll("[data-pane]");
+
+      tabButtons.forEach(btn => {
+        btn.addEventListener("click", () => {
+          const tab = btn.dataset.tab;
+          tabButtons.forEach(b => b.classList.toggle("active", b === btn));
+          panes.forEach(p => p.hidden = p.dataset.pane !== tab);
+        });
+      });
+
+      const openGuide = () => el.guideModal.showModal();
+      const closeGuide = () => el.guideModal.close();
+
+      document.getElementById("openGuideBtn").addEventListener("click", openGuide);
+      document.getElementById("openGuideTopBtn").addEventListener("click", openGuide);
+      document.getElementById("closeGuideBtn").addEventListener("click", closeGuide);
+      document.getElementById("closeGuideTopBtn").addEventListener("click", closeGuide);
+
+      document.querySelectorAll("[data-copy-target]").forEach(button => {
+        button.addEventListener("click", async () => {
+          const targetId = button.dataset.copyTarget;
+          const target = document.getElementById(targetId);
+          if (!target) return;
+
+          try {
+            await navigator.clipboard.writeText(target.textContent || "");
+            setStatus(`已复制 ${targetId} 的命令。`, false);
+          } catch (err) {
+            console.error(err);
+            setStatus("复制失败，请手动选择代码框内容。", true);
+          }
+        });
+      });
+
+      if (!localStorage.getItem("autoshift-guide-seen")) {
+        openGuide();
+        localStorage.setItem("autoshift-guide-seen", "1");
+      }
+    }
+
+    document.getElementById("generateBtn").addEventListener("click", renderJson);
+    document.getElementById("downloadBtn").addEventListener("click", downloadConfig);
+    document.getElementById("copyBtn").addEventListener("click", copyOutput);
+    document.getElementById("addWorkAction").addEventListener("click", () => addAction("work"));
+    document.getElementById("addOffAction").addEventListener("click", () => addAction("off"));
+    document.getElementById("resetBtn").addEventListener("click", resetDefaults);
+    document.getElementById("refreshStateBtn").addEventListener("click", () => refreshLiveState(false));
+    document.getElementById("refreshManualBtn").addEventListener("click", () => refreshLiveState(false));
+    document.getElementById("loadRuntimeBtn").addEventListener("click", loadRuntimeConfig);
+    document.getElementById("saveRuntimeBtn").addEventListener("click", saveRuntimeConfig);
+
+    el.importFile.addEventListener("change", async (evt) => {
+      const file = evt.target.files?.[0];
+      if (!file) return;
+      try {
+        const text = await file.text();
+        parseImportedConfig(text);
+      } catch (err) {
+        console.error(err);
+        setStatus("导入失败，请检查 JSON 格式是否正确。", true);
+      } finally {
+        evt.target.value = "";
+      }
+    });
+
+    renderTables();
+    renderJson();
+    setupGuideModal();
+    (async () => {
+      await refreshLiveState(true);
+      if (state.backendAvailable) {
+        await loadRuntimeConfig();
+      }
+    })();
+    setInterval(() => refreshLiveState(true), 10000);
+  </script>
+</body>
+</html>

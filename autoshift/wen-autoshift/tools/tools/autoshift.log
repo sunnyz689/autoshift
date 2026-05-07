@@ -1,0 +1,424 @@
+[autoshift] 2026/04/16 15:33:04.563481 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 15:33:04.564547 control panel ready: http://127.0.0.1:2407 (config=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json wizard=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config-wizard.html)
+[autoshift] 2026/04/16 15:33:04.564547 steady mode=work now=15:33:04 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:33:18.118421 api/config GET request
+[autoshift] 2026/04/16 15:33:18.119025 api/config GET ok: path=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json bytes=12723
+[autoshift] 2026/04/16 15:33:34.564587 steady mode=work now=15:33:34 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:34:26.620233 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 15:34:26.621469 control panel ready: http://127.0.0.1:2407 (config=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json wizard=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config-wizard.html)
+[autoshift] 2026/04/16 15:34:26.621469 steady mode=work now=15:34:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:34:35.685948 api/config GET request
+[autoshift] 2026/04/16 15:34:35.685948 api/config GET ok: path=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json bytes=12723
+[autoshift] 2026/04/16 15:34:43.360076 api/manual request: app=dangdang-reader operation=start
+[autoshift] 2026/04/16 15:34:43.525392 started D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe pid=30780
+[autoshift] 2026/04/16 15:34:43.525905 api/manual ok: app=dangdang-reader operation=start
+[autoshift] 2026/04/16 15:34:56.622441 steady mode=work now=15:34:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:35:26.621573 steady mode=work now=15:35:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:35:28.838608 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 15:35:28.984742 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=3912
+[autoshift] 2026/04/16 15:35:28.985507 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 15:35:56.621772 steady mode=work now=15:35:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:36:26.621649 steady mode=work now=15:36:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:36:56.623006 steady mode=work now=15:36:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:37:26.622020 steady mode=work now=15:37:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:37:56.622049 steady mode=work now=15:37:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:38:26.622181 steady mode=work now=15:38:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:38:56.622014 steady mode=work now=15:38:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:39:26.621858 steady mode=work now=15:39:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:39:56.621845 steady mode=work now=15:39:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:40:26.622020 steady mode=work now=15:40:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:40:56.621704 steady mode=work now=15:40:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:41:26.621635 steady mode=work now=15:41:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:41:56.622010 steady mode=work now=15:41:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:42:26.621921 steady mode=work now=15:42:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:42:56.621792 steady mode=work now=15:42:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:43:26.621790 steady mode=work now=15:43:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:43:56.621688 steady mode=work now=15:43:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:44:26.621638 steady mode=work now=15:44:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:44:56.622037 steady mode=work now=15:44:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:45:26.621504 steady mode=work now=15:45:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:45:56.621939 steady mode=work now=15:45:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:46:26.621837 steady mode=work now=15:46:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:46:40.766518 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 15:46:40.916481 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=20924
+[autoshift] 2026/04/16 15:46:40.916481 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 15:46:56.621719 steady mode=work now=15:46:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:47:26.621898 steady mode=work now=15:47:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:47:56.621948 steady mode=work now=15:47:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:48:26.621553 steady mode=work now=15:48:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:48:56.621687 steady mode=work now=15:48:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:49:26.621750 steady mode=work now=15:49:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:49:56.622545 steady mode=work now=15:49:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:50:26.622126 steady mode=work now=15:50:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:50:56.621878 steady mode=work now=15:50:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:51:26.621936 steady mode=work now=15:51:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:51:56.621735 steady mode=work now=15:51:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:52:26.622132 steady mode=work now=15:52:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:52:56.621973 steady mode=work now=15:52:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:53:26.686513 steady mode=work now=15:53:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:53:56.867357 steady mode=work now=15:53:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:54:26.621655 steady mode=work now=15:54:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:54:56.622013 steady mode=work now=15:54:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:55:26.622021 steady mode=work now=15:55:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:55:56.622122 steady mode=work now=15:55:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:56:26.621911 steady mode=work now=15:56:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:56:56.621838 steady mode=work now=15:56:56 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:57:26.622034 steady mode=work now=15:57:26 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:57:49.893433 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 15:57:49.894474 control panel ready: http://127.0.0.1:2407 (config=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json wizard=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config-wizard.html)
+[autoshift] 2026/04/16 15:57:49.894474 steady mode=work now=15:57:49 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:58:02.348986 api/config GET request
+[autoshift] 2026/04/16 15:58:02.348986 api/config GET ok: path=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json bytes=12723
+[autoshift] 2026/04/16 15:58:07.198049 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 15:58:07.361813 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=13272
+[autoshift] 2026/04/16 15:58:07.362332 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 15:58:19.894822 steady mode=work now=15:58:19 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:58:28.487565 api/config POST request
+[autoshift] 2026/04/16 15:58:28.501852 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 15:58:28.501852 steady mode=work now=15:58:28 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:58:28.710941 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=6852
+[autoshift] 2026/04/16 15:58:28.710941 api/config POST ok: path=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json bytes=12763
+[autoshift] 2026/04/16 15:58:30.724967 api/config GET request
+[autoshift] 2026/04/16 15:58:30.725480 api/config GET ok: path=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json bytes=12763
+[autoshift] 2026/04/16 15:58:49.894960 steady mode=work now=15:58:49 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:58:55.142302 api/config POST request
+[autoshift] 2026/04/16 15:58:55.179983 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 15:58:55.179983 steady mode=work now=15:58:55 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:58:55.179983 api/config POST ok: path=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json bytes=12723
+[autoshift] 2026/04/16 15:58:58.204240 api/config GET request
+[autoshift] 2026/04/16 15:58:58.204240 api/config GET ok: path=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json bytes=12723
+[autoshift] 2026/04/16 15:59:19.894693 steady mode=work now=15:59:19 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 15:59:49.895009 steady mode=work now=15:59:49 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:00:19.894905 steady mode=work now=16:00:19 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:00:49.894914 steady mode=work now=16:00:49 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:01:16.094758 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:01:16.265098 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=27416
+[autoshift] 2026/04/16 16:01:16.265098 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:01:21.200446 steady mode=work now=16:01:21 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:01:49.894677 steady mode=work now=16:01:49 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:02:19.894605 steady mode=work now=16:02:19 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:02:49.895021 steady mode=work now=16:02:49 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:03:19.894784 steady mode=work now=16:03:19 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:03:49.894580 steady mode=work now=16:03:49 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:04:19.894584 steady mode=work now=16:04:19 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:04:49.894778 steady mode=work now=16:04:49 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:05:19.895008 steady mode=work now=16:05:19 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:05:49.894982 steady mode=work now=16:05:49 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:06:19.894532 steady mode=work now=16:06:19 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:06:49.894542 steady mode=work now=16:06:49 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:07:19.894927 steady mode=work now=16:07:19 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:07:49.895187 steady mode=work now=16:07:49 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:08:19.895123 steady mode=work now=16:08:19 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:08:49.895135 steady mode=work now=16:08:49 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:09:18.503705 steady mode=work now=16:09:18 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:09:48.503864 steady mode=work now=16:09:48 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:10:18.503906 steady mode=work now=16:10:18 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:10:48.504966 steady mode=work now=16:10:48 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:11:18.504214 steady mode=work now=16:11:18 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:11:48.504381 steady mode=work now=16:11:48 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:12:18.504143 steady mode=work now=16:12:18 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:12:48.503854 steady mode=work now=16:12:48 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:13:18.504185 steady mode=work now=16:13:18 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:13:48.504280 steady mode=work now=16:13:48 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:14:18.504124 steady mode=work now=16:14:18 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:14:48.504611 steady mode=work now=16:14:48 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:15:18.503932 steady mode=work now=16:15:18 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:15:48.503939 steady mode=work now=16:15:48 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:16:18.503785 steady mode=work now=16:16:18 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:16:48.504036 steady mode=work now=16:16:48 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:17:10.782762 api/manual request: app=workbuddy operation=stop
+[autoshift] 2026/04/16 16:17:11.205424 graceful stop failed for WorkBuddy: taskkill WorkBuddy.exe: exit status 128: 错误: 无法终止 PID 29812 (属于 PID 27232 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 27928 (属于 PID 23588 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 24340 (属于 PID 20732 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 22904 (属于 PID 27196 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+成功: 给进程发送了终止信号，进程的 PID 为 19112，是 PID 1456 的子项。
+成功: 给进程发送了终止信号，进程的 PID 为 30080，是 PID 20044 的子项。
+成功: 给进程发送了终止信号，进程的 PID 为 9608，是 PID 20044 的子项。
+成功: 给进程发送了终止信号，进程的 PID 为 28852，是 PID 20044 的子项。
+错误: 无法终止 PID 20872 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 22204 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 30012 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 23220 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 23632 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 16712 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 27232 (属于 PID 20044 子进程)的进程。
+原因: 一个或多个此进程的子进程仍然在运行。
+错误: 无法终止 PID 5016 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 23588 (属于 PID 20044 子进程)的进程。
+原因: 一个或多个此进程的子进程仍然在运行。
+错误: 无法终止 PID 29296 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 29828 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 18860 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 13696 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 24148 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 20732 (属于 PID 20044 子进程)的进程。
+原因: 一个或多个此进程的子进程仍然在运行。
+错误: 无法终止 PID 25512 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 30292 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 2360 (属于 PID 20044 子进程)的进程。
+原因: 只能强行终止这个进程(带 /F 选项)。
+错误: 无法终止 PID 27196 (属于 PID 20044 子进程)的进程。
+原因: 一个或多个此进程的子进程仍然在运行。
+成功: 给进程发送了终止信号，进程的 PID 为 1456，是 PID 20044 的子项。
+错误: 无法终止 PID 20044 (属于 PID 9056 子进程)的进程。
+原因: 一个或多个此进程的子进程仍然在运行。
+[autoshift] 2026/04/16 16:17:11.357391 stopped WorkBuddy.exe force=true
+[autoshift] 2026/04/16 16:17:13.638920 api/manual ok: app=workbuddy operation=stop
+[autoshift] 2026/04/16 16:17:18.503794 steady mode=work now=16:17:18 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:17:23.631291 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:17:23.755877 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=25608
+[autoshift] 2026/04/16 16:17:23.756950 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:17:46.447215 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 16:17:46.448263 control panel ready: http://127.0.0.1:2407 (config=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json wizard=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config-wizard.html)
+[autoshift] 2026/04/16 16:17:46.448263 steady mode=work now=16:17:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:17:51.968902 api/config GET request
+[autoshift] 2026/04/16 16:17:51.969406 api/config GET ok: path=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json bytes=12723
+[autoshift] 2026/04/16 16:18:00.367632 api/manual request: app=wps operation=stop
+[autoshift] 2026/04/16 16:18:02.158095 stopped wps.exe force=true
+[autoshift] 2026/04/16 16:18:03.158754 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:18:03.310632 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=30900
+[autoshift] 2026/04/16 16:18:03.451299 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:18:16.448689 steady mode=work now=16:18:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:18:23.748740 api/manual failed: app=wps operation=stop err=timeout waiting for wps to exit
+[autoshift] 2026/04/16 16:18:30.845972 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:18:31.965519 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=31828
+[autoshift] 2026/04/16 16:18:32.080094 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:18:46.448758 steady mode=work now=16:18:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:19:01.606848 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:19:02.973225 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=33776
+[autoshift] 2026/04/16 16:19:03.128228 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:19:16.448329 steady mode=work now=16:19:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:19:46.448849 steady mode=work now=16:19:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:20:16.448613 steady mode=work now=16:20:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:20:46.449141 steady mode=work now=16:20:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:21:16.448384 steady mode=work now=16:21:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:21:46.448604 steady mode=work now=16:21:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:22:16.448718 steady mode=work now=16:22:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:22:46.448954 steady mode=work now=16:22:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:23:16.448451 steady mode=work now=16:23:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:23:46.448800 steady mode=work now=16:23:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:24:16.448872 steady mode=work now=16:24:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:24:46.448804 steady mode=work now=16:24:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:26:29.345887 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 16:26:29.357019 control panel ready: http://127.0.0.1:2407 (config=tools\config.json wizard=tools\config-wizard.html)
+[autoshift] 2026/04/16 16:26:29.357019 steady mode=work now=16:26:29 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:26:37.000524 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 16:26:37.001572 run tray: start control panel server: listen tcp 127.0.0.1:2407: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+[autoshift] 2026/04/16 16:26:53.290490 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:26:53.694329 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=10628
+[autoshift] 2026/04/16 16:26:53.844892 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:26:59.357453 steady mode=work now=16:26:59 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:27:29.357515 steady mode=work now=16:27:29 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:27:59.357634 steady mode=work now=16:27:59 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:28:29.357209 steady mode=work now=16:28:29 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:28:59.357338 steady mode=work now=16:28:59 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:29:29.357572 steady mode=work now=16:29:29 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:29:59.357314 steady mode=work now=16:29:59 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:30:29.357653 steady mode=work now=16:30:29 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:30:59.357264 steady mode=work now=16:30:59 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:31:29.357096 steady mode=work now=16:31:29 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:31:59.357560 steady mode=work now=16:31:59 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:32:29.357747 steady mode=work now=16:32:29 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:32:59.357513 steady mode=work now=16:32:59 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:33:29.357521 steady mode=work now=16:33:29 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:33:59.357723 steady mode=work now=16:33:59 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:34:29.357257 steady mode=work now=16:34:29 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:34:59.357834 steady mode=work now=16:34:59 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:35:29.357568 steady mode=work now=16:35:29 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:35:59.357151 steady mode=work now=16:35:59 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:36:25.029699 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 16:36:25.039101 control panel ready: http://127.0.0.1:2407 (config=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json wizard=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config-wizard.html)
+[autoshift] 2026/04/16 16:36:25.039101 steady mode=work now=16:36:25 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:36:27.960452 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 16:36:27.961492 run tray: start control panel server: listen tcp 127.0.0.1:2407: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+[autoshift] 2026/04/16 16:36:35.502987 api/config GET request
+[autoshift] 2026/04/16 16:36:35.502987 api/config GET ok: path=F:\sys\o\OneDrive - LightGroup\programs\2_bytools\claudecode\autoshift\wen-autoshift\tools\config.json bytes=12723
+[autoshift] 2026/04/16 16:36:37.279710 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:36:37.382974 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=19024
+[autoshift] 2026/04/16 16:36:37.484362 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:36:55.877538 steady mode=work now=16:36:55 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:38:54.561884 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 16:38:54.562920 control panel ready: http://127.0.0.1:2407 (config=tools\config.json wizard=tools\config-wizard.html)
+[autoshift] 2026/04/16 16:38:54.562920 steady mode=work now=16:38:54 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:39:02.634972 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:39:02.820600 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=15832
+[autoshift] 2026/04/16 16:39:02.964104 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:39:06.983764 api/manual request: app=onedrive operation=start
+[autoshift] 2026/04/16 16:39:09.028879 api/manual failed: app=onedrive operation=start err=start path "%LOCALAPPDATA%\\Microsoft\\OneDrive\\OneDrive.exe" not found: GetFileAttributesEx %LOCALAPPDATA%\Microsoft\OneDrive\OneDrive.exe: The system cannot find the path specified.
+[autoshift] 2026/04/16 16:39:13.025991 api/manual request: app=qclaw operation=start
+[autoshift] 2026/04/16 16:39:13.559411 started F:\slow_sw\ai\qclaw\QClaw.exe pid=24984
+[autoshift] 2026/04/16 16:39:13.646270 api/manual ok: app=qclaw operation=start
+[autoshift] 2026/04/16 16:39:24.563178 steady mode=work now=16:39:24 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:39:53.952983 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:39:54.141744 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=26852
+[autoshift] 2026/04/16 16:39:54.267426 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:39:55.976120 steady mode=work now=16:39:55 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:39:58.289385 api/manual request: app=onedrive operation=start
+[autoshift] 2026/04/16 16:39:58.410733 api/manual failed: app=onedrive operation=start err=start path "%LOCALAPPDATA%\\Microsoft\\OneDrive\\OneDrive.exe" not found: GetFileAttributesEx %LOCALAPPDATA%\Microsoft\OneDrive\OneDrive.exe: The system cannot find the path specified.
+[autoshift] 2026/04/16 16:40:02.565220 api/manual request: app=qclaw operation=start
+[autoshift] 2026/04/16 16:40:02.693697 started F:\slow_sw\ai\qclaw\QClaw.exe pid=21992
+[autoshift] 2026/04/16 16:40:02.817769 api/manual ok: app=qclaw operation=start
+[autoshift] 2026/04/16 16:40:06.628791 api/manual request: app=proxifier operation=start
+[autoshift] 2026/04/16 16:40:09.129304 started F:\slow_sw\tools\Proxifier\Proxifier.exe pid=5012
+[autoshift] 2026/04/16 16:40:09.223872 api/manual ok: app=proxifier operation=start
+[autoshift] 2026/04/16 16:40:24.563063 steady mode=work now=16:40:24 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:40:54.563492 steady mode=work now=16:40:54 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:41:24.563501 steady mode=work now=16:41:24 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:41:54.563241 steady mode=work now=16:41:54 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:42:24.563135 steady mode=work now=16:42:24 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:42:35.444741 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:42:35.555778 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=33768
+[autoshift] 2026/04/16 16:42:35.678605 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:42:39.788699 api/manual request: app=onedrive operation=start
+[autoshift] 2026/04/16 16:42:39.974840 api/manual failed: app=onedrive operation=start err=start path "%LOCALAPPDATA%\\Microsoft\\OneDrive\\OneDrive.exe" not found: GetFileAttributesEx %LOCALAPPDATA%\Microsoft\OneDrive\OneDrive.exe: The system cannot find the path specified.
+[autoshift] 2026/04/16 16:42:43.973164 api/manual request: app=qclaw operation=start
+[autoshift] 2026/04/16 16:42:44.143539 started F:\slow_sw\ai\qclaw\QClaw.exe pid=11072
+[autoshift] 2026/04/16 16:42:44.256452 api/manual ok: app=qclaw operation=start
+[autoshift] 2026/04/16 16:42:48.533681 api/manual request: app=proxifier operation=start
+[autoshift] 2026/04/16 16:42:48.624935 started F:\slow_sw\tools\Proxifier\Proxifier.exe pid=31376
+[autoshift] 2026/04/16 16:42:48.739613 api/manual ok: app=proxifier operation=start
+[autoshift] 2026/04/16 16:42:54.563430 steady mode=work now=16:42:54 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:43:16.627881 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 16:43:16.629269 control panel ready: http://127.0.0.1:2407 (config=tools\config.json wizard=tools\config-wizard.html)
+[autoshift] 2026/04/16 16:43:16.629269 steady mode=work now=16:43:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:43:26.864495 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:43:27.030577 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=28088
+[autoshift] 2026/04/16 16:43:27.162410 api/manual ok: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:43:31.093719 api/manual request: app=onedrive operation=start
+[autoshift] 2026/04/16 16:43:31.184355 started C:\Users\wind\AppData\Local\Microsoft\OneDrive\OneDrive.exe pid=17812
+[autoshift] 2026/04/16 16:43:31.313747 api/manual ok: app=onedrive operation=start
+[autoshift] 2026/04/16 16:43:35.145120 api/manual request: app=qclaw operation=start
+[autoshift] 2026/04/16 16:43:35.264779 started F:\slow_sw\ai\qclaw\QClaw.exe pid=24788
+[autoshift] 2026/04/16 16:43:35.391261 api/manual ok: app=qclaw operation=start
+[autoshift] 2026/04/16 16:43:39.313700 api/manual request: app=proxifier operation=start
+[autoshift] 2026/04/16 16:43:39.421774 started F:\slow_sw\tools\Proxifier\Proxifier.exe pid=21952
+[autoshift] 2026/04/16 16:43:39.543960 api/manual ok: app=proxifier operation=start
+[autoshift] 2026/04/16 16:43:46.629716 steady mode=work now=16:43:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:44:16.629526 steady mode=work now=16:44:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:44:46.629731 steady mode=work now=16:44:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:44:54.271606 api/config POST request
+[autoshift] 2026/04/16 16:44:54.931469 config reloaded: profile=wen work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 16:44:54.931469 steady mode=work now=16:44:54 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:44:54.931469 api/config POST ok: path=tools\config.json bytes=12740
+[autoshift] 2026/04/16 16:44:57.034127 api/config GET request
+[autoshift] 2026/04/16 16:44:57.034127 api/config GET ok: path=tools\config.json bytes=12740
+[autoshift] 2026/04/16 16:45:16.629783 steady mode=work now=16:45:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:45:46.629902 steady mode=work now=16:45:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:46:16.629623 steady mode=work now=16:46:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:46:46.629615 steady mode=work now=16:46:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:47:16.629581 steady mode=work now=16:47:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:47:46.629761 steady mode=work now=16:47:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:48:16.629752 steady mode=work now=16:48:16 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:48:46.629363 steady mode=work now=16:48:46 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:48:53.270591 engine initialized: profile=wen initial_mode=work work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 16:48:53.271727 control panel ready: http://127.0.0.1:2407 (config=tools\config.json wizard=tools\config-wizard.html)
+[autoshift] 2026/04/16 16:48:53.271727 steady mode=work now=16:48:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:48:58.144906 api/manual request: app=workbuddy operation=start
+[autoshift] 2026/04/16 16:48:58.292119 api/manual failed: app=workbuddy operation=start err=workbuddy is already running
+[autoshift] 2026/04/16 16:49:02.411328 api/manual request: app=onedrive operation=start
+[autoshift] 2026/04/16 16:49:02.522570 started C:\Users\wind\AppData\Local\Microsoft\OneDrive\OneDrive.exe pid=32888
+[autoshift] 2026/04/16 16:49:02.650873 api/manual ok: app=onedrive operation=start
+[autoshift] 2026/04/16 16:49:07.004010 api/manual request: app=qclaw operation=start
+[autoshift] 2026/04/16 16:49:09.180614 api/manual failed: app=qclaw operation=start err=qclaw is already running
+[autoshift] 2026/04/16 16:49:13.722414 api/manual request: app=proxifier operation=start
+[autoshift] 2026/04/16 16:49:13.832473 api/manual failed: app=proxifier operation=start err=proxifier is already running
+[autoshift] 2026/04/16 16:49:23.271848 steady mode=work now=16:49:23 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:49:53.272254 steady mode=work now=16:49:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:50:23.272281 steady mode=work now=16:50:23 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:50:35.678342 api/config POST request
+[autoshift] 2026/04/16 16:50:35.678342 api/config POST decode failed: path=tools\config.json err=invalid character '\n' in string literal
+[autoshift] 2026/04/16 16:50:53.272216 steady mode=work now=16:50:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:51:23.271968 steady mode=work now=16:51:23 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:51:53.271889 steady mode=work now=16:51:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:52:23.272209 steady mode=work now=16:52:23 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:52:53.272196 steady mode=work now=16:52:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:53:23.272192 steady mode=work now=16:53:23 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:53:53.272229 steady mode=work now=16:53:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:54:23.272381 steady mode=work now=16:54:23 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:54:53.272184 steady mode=work now=16:54:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:55:23.272102 steady mode=work now=16:55:23 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:55:53.272159 steady mode=work now=16:55:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:56:23.272306 steady mode=work now=16:56:23 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:56:53.272343 steady mode=work now=16:56:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:57:23.271872 steady mode=work now=16:57:23 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:57:53.271894 steady mode=work now=16:57:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:58:23.271867 steady mode=work now=16:58:23 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:58:49.694647 api/config GET request
+[autoshift] 2026/04/16 16:58:49.694647 api/config GET parse failed: path=tools\config.json err=invalid character '茂' looking for beginning of value
+[autoshift] 2026/04/16 16:58:53.271956 steady mode=work now=16:58:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:59:23.272070 steady mode=work now=16:59:23 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 16:59:53.272000 steady mode=work now=16:59:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 17:00:23.271867 steady mode=work now=17:00:23 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 17:00:53.272288 steady mode=work now=17:00:53 next_switch=2026-04-16 17:30:00
+[autoshift] 2026/04/16 17:38:35.282540 engine initialized: profile=wen initial_mode=offwork work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 17:38:35.362431 steady mode=offwork now=17:38:35 next_switch=2026-04-17 08:30:00
+[autoshift] 2026/04/16 17:38:35.791719 started F:\slow_sw\auto\yingdao\shadowbot-6.0.30\ShadowBot.Shell.exe pid=34128
+[autoshift] 2026/04/16 17:38:38.692450 started D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe pid=26128
+[autoshift] 2026/04/16 17:38:40.835942 engine initialized: profile=wen initial_mode=offwork work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 17:38:40.835942 steady mode=offwork now=17:38:40 next_switch=2026-04-17 08:30:00
+[autoshift] 2026/04/16 17:38:41.427653 started D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe pid=23748
+[autoshift] 2026/04/16 17:38:48.739966 unelevated start had no visible response within 10s, retrying elevated launch: D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe
+[autoshift] 2026/04/16 17:38:48.768640 requested elevated launch for D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe
+[autoshift] 2026/04/16 17:38:51.463943 unelevated start had no visible response within 10s, retrying elevated launch: D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe
+[autoshift] 2026/04/16 17:38:51.476117 requested elevated launch for D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe
+[autoshift] 2026/04/16 17:38:58.862932 run once: timeout waiting for Androws to start
+[autoshift] 2026/04/16 17:39:01.502690 run once: timeout waiting for Androws to start
+[autoshift] 2026/04/16 17:39:08.829480 engine initialized: profile=wen initial_mode=offwork work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 17:39:08.848198 control panel ready: http://127.0.0.1:2407 (config=tools\config.json wizard=tools\config-wizard.html)
+[autoshift] 2026/04/16 17:39:08.848198 steady mode=offwork now=17:39:08 next_switch=2026-04-17 08:30:00
+[autoshift] 2026/04/16 17:39:09.627289 started D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe pid=25920
+[autoshift] 2026/04/16 17:39:20.249540 unelevated start had no visible response within 10s, retrying elevated launch: D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe
+[autoshift] 2026/04/16 17:39:20.623760 requested elevated launch for D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe
+[autoshift] 2026/04/16 17:39:30.902958 engine stopped with error: timeout waiting for Androws to start
+[autoshift] 2026/04/16 17:42:24.523912 engine initialized: profile=wen initial_mode=offwork work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 17:42:24.535246 steady mode=offwork now=17:42:24 next_switch=2026-04-17 08:30:00
+[autoshift] 2026/04/16 17:42:25.116174 started D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe pid=33696
+[autoshift] 2026/04/16 17:42:35.249889 unelevated start had no visible response within 10s, retrying elevated launch: D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe
+[autoshift] 2026/04/16 17:42:35.266772 requested elevated launch for D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe
+[autoshift] 2026/04/16 17:42:45.508466 run once: timeout waiting for Androws to start
+[autoshift] 2026/04/16 17:44:35.041243 engine initialized: profile=wen initial_mode=offwork work_start=08:30 offwork_start=17:30
+[autoshift] 2026/04/16 17:44:35.042310 control panel ready: http://127.0.0.1:2407 (config=tools\config.json wizard=tools\config-wizard.html)
+[autoshift] 2026/04/16 17:44:35.042310 steady mode=offwork now=17:44:35 next_switch=2026-04-17 08:30:00
+[autoshift] 2026/04/16 17:44:35.743874 started D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe pid=35256
+[autoshift] 2026/04/16 17:44:46.330612 unelevated start had no visible response within 10s, retrying elevated launch: D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe
+[autoshift] 2026/04/16 17:44:46.342351 requested elevated launch for D:\fast_sw\auto\Androws\Application\AndrowsLauncher.exe
+[autoshift] 2026/04/16 17:44:56.740986 engine stopped with error: timeout waiting for Androws to start
+[autoshift] 2026/04/17 07:27:01.573020 api/config GET request
+[autoshift] 2026/04/17 07:27:01.680466 api/config GET ok: path=tools\config.json bytes=12767
+[autoshift] 2026/04/17 08:22:41.048066 manual tick requested from tray
+[autoshift] 2026/04/17 08:22:41.080517 manual check requested: current=offwork desired=offwork
+[autoshift] 2026/04/17 08:22:58.689675 api/manual request: app=onedrive operation=stop
+[autoshift] 2026/04/17 08:23:01.854693 api/manual request: app=onedrive operation=stop
+[autoshift] 2026/04/17 08:23:05.094640 api/manual request: app=steam operation=stop
+[autoshift] 2026/04/17 08:24:44.855672 started F:\slow_sw\ai\WorkBuddy\WorkBuddy.exe pid=4752
+[autoshift] 2026/04/17 08:28:47.972699 started F:\slow_sw\auto\yingdao\shadowbot-6.0.30\ShadowBot.Shell.exe pid=20328
+[autoshift] 2026/04/17 08:34:51.243718 started F:\slow_sw\ai\qclaw\QClaw.exe pid=3756
+[autoshift] 2026/04/17 08:43:10.253849 api/manual failed: app=onedrive operation=stop err=taskkill OneDrive.Sync.Service.exe: context canceled: 
+[autoshift] 2026/04/17 08:43:10.254355 api/manual failed: app=steam operation=stop err=taskkill steam.exe: context canceled: 
+[autoshift] 2026/04/17 08:43:10.254890 api/manual failed: app=onedrive operation=stop err=taskkill OneDrive.Sync.Service.exe: context canceled: 
+[autoshift] 2026/04/17 08:43:10.260267 api/config GET request
+[autoshift] 2026/04/17 08:43:10.390842 api/config GET ok: path=tools\config.json bytes=12767
+[autoshift] 2026/04/17 08:50:47.290204 api/config GET request
+[autoshift] 2026/04/17 08:50:47.290204 api/config GET ok: path=tools\config.json bytes=12767
+[autoshift] 2026/04/17 11:09:26.756391 api/config GET request
+[autoshift] 2026/04/17 11:09:26.798223 api/config GET ok: path=tools\config.json bytes=12767
+[autoshift] 2026/04/17 11:26:38.092500 api/config GET request
+[autoshift] 2026/04/17 11:26:38.092500 api/config GET ok: path=tools\config.json bytes=12767

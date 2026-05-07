@@ -1,0 +1,41 @@
+{"at":"2026-04-16T14:37:38.1369803+08:00","app_name":"ccswitch","operation":"start","mode":"work","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T14:37:38.3896745+08:00","app_name":"Proxifier","operation":"start","mode":"work","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T14:50:57.9928162+08:00","app_name":"ccswitch","operation":"start","mode":"work","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T14:50:58.2188184+08:00","app_name":"Proxifier","operation":"start","mode":"work","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T16:26:53.2904906+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T16:39:02.6349721+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T16:39:08.9224747+08:00","app_name":"onedrive","operation":"start","mode":"work","source":"manual","result":"fail","message":"start path \"%LOCALAPPDATA%\\\\Microsoft\\\\OneDrive\\\\OneDrive.exe\" not found: GetFileAttributesEx %LOCALAPPDATA%\\Microsoft\\OneDrive\\OneDrive.exe: The system cannot find the path specified."}
+{"at":"2026-04-16T16:39:13.0259912+08:00","app_name":"qclaw","operation":"start","mode":"work","source":"manual","result":"ok","message":"qclaw start ok"}
+{"at":"2026-04-16T16:39:53.9529836+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T16:39:58.289385+08:00","app_name":"onedrive","operation":"start","mode":"work","source":"manual","result":"fail","message":"start path \"%LOCALAPPDATA%\\\\Microsoft\\\\OneDrive\\\\OneDrive.exe\" not found: GetFileAttributesEx %LOCALAPPDATA%\\Microsoft\\OneDrive\\OneDrive.exe: The system cannot find the path specified."}
+{"at":"2026-04-16T16:40:02.5652203+08:00","app_name":"qclaw","operation":"start","mode":"work","source":"manual","result":"ok","message":"qclaw start ok"}
+{"at":"2026-04-16T16:40:08.6840336+08:00","app_name":"proxifier","operation":"start","mode":"work","source":"manual","result":"ok","message":"proxifier start ok"}
+{"at":"2026-04-16T16:42:35.4447412+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T16:42:39.8544498+08:00","app_name":"onedrive","operation":"start","mode":"work","source":"manual","result":"fail","message":"start path \"%LOCALAPPDATA%\\\\Microsoft\\\\OneDrive\\\\OneDrive.exe\" not found: GetFileAttributesEx %LOCALAPPDATA%\\Microsoft\\OneDrive\\OneDrive.exe: The system cannot find the path specified."}
+{"at":"2026-04-16T16:42:43.9736699+08:00","app_name":"qclaw","operation":"start","mode":"work","source":"manual","result":"ok","message":"qclaw start ok"}
+{"at":"2026-04-16T16:42:48.5336812+08:00","app_name":"proxifier","operation":"start","mode":"work","source":"manual","result":"ok","message":"proxifier start ok"}
+{"at":"2026-04-16T16:43:26.8644957+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"ok","message":"workbuddy start ok"}
+{"at":"2026-04-16T16:43:31.0937193+08:00","app_name":"onedrive","operation":"start","mode":"work","source":"manual","result":"ok","message":"onedrive start ok"}
+{"at":"2026-04-16T16:43:35.1451207+08:00","app_name":"qclaw","operation":"start","mode":"work","source":"manual","result":"ok","message":"qclaw start ok"}
+{"at":"2026-04-16T16:43:39.3137+08:00","app_name":"proxifier","operation":"start","mode":"work","source":"manual","result":"ok","message":"proxifier start ok"}
+{"at":"2026-04-16T16:48:58.1454118+08:00","app_name":"workbuddy","operation":"start","mode":"work","source":"manual","result":"fail","message":"workbuddy is already running"}
+{"at":"2026-04-16T16:49:02.4113281+08:00","app_name":"onedrive","operation":"start","mode":"work","source":"manual","result":"ok","message":"onedrive start ok"}
+{"at":"2026-04-16T16:49:09.0467015+08:00","app_name":"qclaw","operation":"start","mode":"work","source":"manual","result":"fail","message":"qclaw is already running"}
+{"at":"2026-04-16T16:49:13.7224142+08:00","app_name":"proxifier","operation":"start","mode":"work","source":"manual","result":"fail","message":"proxifier is already running"}
+{"at":"2026-04-16T17:38:38.3562711+08:00","app_name":"shadowbot","operation":"start","mode":"offwork","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-16T17:38:58.8629327+08:00","app_name":"dangdang-reader","operation":"start","mode":"offwork","source":"auto","result":"fail","message":"timeout waiting for Androws to start"}
+{"at":"2026-04-16T17:39:01.5026907+08:00","app_name":"dangdang-reader","operation":"start","mode":"offwork","source":"auto","result":"fail","message":"timeout waiting for Androws to start"}
+{"at":"2026-04-16T17:39:30.8915449+08:00","app_name":"dangdang-reader","operation":"start","mode":"offwork","source":"auto","result":"fail","message":"timeout waiting for Androws to start"}
+{"at":"2026-04-16T17:42:45.5079622+08:00","app_name":"dangdang-reader","operation":"start","mode":"offwork","source":"auto","result":"fail","message":"timeout waiting for Androws to start"}
+{"at":"2026-04-16T17:44:56.7409861+08:00","app_name":"dangdang-reader","operation":"start","mode":"offwork","source":"auto","result":"fail","message":"timeout waiting for Androws to start"}
+{"at":"2026-04-17T08:22:41.0805176+08:00","app_name":"vscode","operation":"stop","mode":"offwork","source":"auto","result":"skip","message":"process was started manually or is not auto-owned today"}
+{"at":"2026-04-17T08:22:41.1693024+08:00","app_name":"ccswitch","operation":"stop","mode":"offwork","source":"auto","result":"skip","message":"process was started manually or is not auto-owned today"}
+{"at":"2026-04-17T08:22:41.5952014+08:00","app_name":"onedrive","operation":"start","mode":"offwork","source":"auto","result":"skip","message":"process already running"}
+{"at":"2026-04-17T08:24:47.556605+08:00","app_name":"workbuddy","operation":"start","mode":"offwork","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-17T08:28:50.192427+08:00","app_name":"shadowbot","operation":"start","mode":"offwork","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-17T08:34:53.8241237+08:00","app_name":"qclaw","operation":"start","mode":"offwork","source":"auto","result":"ok","message":"started"}
+{"at":"2026-04-17T08:42:53.9613999+08:00","app_name":"dangdang-reader","operation":"start","mode":"offwork","source":"auto","result":"skip","message":"process already running"}
+{"at":"2026-04-17T08:42:53.9613999+08:00","app_name":"wps","operation":"stop","mode":"offwork","source":"auto","result":"skip","message":"process was started manually or is not auto-owned today"}
+{"at":"2026-04-17T08:42:58.4165759+08:00","app_name":"onedrive","operation":"stop","mode":"offwork","source":"manual","result":"fail","message":"taskkill OneDrive.Sync.Service.exe: context canceled: "}
+{"at":"2026-04-17T08:43:00.4559588+08:00","app_name":"steam","operation":"stop","mode":"offwork","source":"manual","result":"fail","message":"taskkill steam.exe: context canceled: "}
+{"at":"2026-04-17T08:43:00.4559588+08:00","app_name":"onedrive","operation":"stop","mode":"offwork","source":"manual","result":"fail","message":"taskkill OneDrive.Sync.Service.exe: context canceled: "}

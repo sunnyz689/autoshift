@@ -1,0 +1,18 @@
+# AutoShift AI Collaboration Prompt (Project Scope)
+
+Project: `wen-autoshift`
+
+Working constraints:
+
+1. Keep behavior config-driven (`tools/config.json`) and avoid hard-coded app policies.
+2. Prefer minimal, low-risk changes for production-like local automation.
+3. Validate process-related changes with scripts under `tools/` and `go test ./...`.
+4. Keep Windows-specific code in platform-specific files.
+5. Sync docs in `docs/` after verified changes.
+
+Primary acceptance focus:
+
+- Reliable mode transition.
+- Safe app start/stop behavior.
+- Practical mixed-privilege compatibility.
+- Observable logs and repeatable verification.

@@ -1,0 +1,233 @@
+{
+  "machine_name": "wen",
+  "log_file": ".\\tools\\autoshift.log",
+  "tick_seconds": 30,
+  "profiles": {
+    "wen": {
+      "work_start": "08:30",
+      "offwork_start": "17:30",
+      "prompt_on_active": true,
+      "suppress_prompts": true,
+      "prompt_timeout_seconds": 60,
+      "snooze_minutes": 15,
+      "startup_stagger_seconds": 120,
+      "health_check_seconds": 60,
+      "work_mode": {
+        "name": "work",
+        "actions": [
+          {
+            "name": "workbuddy-gate",
+            "kind": "gate",
+            "process_name": "workbuddy",
+            "exec_path": "",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": "workbuddy 是否已经完成签到？OK=继续关闭，Cancel=推迟15分钟。"
+          },
+          {
+            "name": "workbuddy",
+            "kind": "save_stop",
+            "process_name": "WorkBuddy",
+            "exec_path": "F:\\slow_sw\\ai\\WorkBuddy\\WorkBuddy.exe",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "onedrive",
+            "kind": "stop",
+            "process_name": "OneDrive",
+            "exec_path": "C:\\Users\\wind\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "qclaw",
+            "kind": "stop",
+            "process_name": "QClaw",
+            "exec_path": "F:\\slow_sw\\ai\\qclaw\\QClaw.exe",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "shadowbot",
+            "kind": "stop",
+            "process_name": "ShadowBot.Shell",
+            "exec_path": "F:\\slow_sw\\auto\\yingdao\\shadowbot-6.0.30\\ShadowBot.Shell.exe",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "dangdang-reader",
+            "kind": "stop",
+            "process_name": "Androws",
+            "exec_path": "D:\\fast_sw\\auto\\Androws\\Application\\AndrowsLauncher.exe",
+            "args": [
+              "--from",
+              "2",
+              "--launch-pkg-name",
+              "com.dangdang.reader",
+              "--launch-proc-name",
+              "Androws.exe"
+            ],
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "appbao-assistant",
+            "kind": "stop",
+            "process_name": "AndrowsAssistant",
+            "exec_path": "",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "appbao-download-service",
+            "kind": "stop",
+            "process_name": "AndrowsDlSvr",
+            "exec_path": "",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "appbao-store",
+            "kind": "stop",
+            "process_name": "AndrowsStore",
+            "exec_path": "",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "appbao-service",
+            "kind": "stop",
+            "process_name": "AndrowsSvr",
+            "exec_path": "",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "appbao-vm",
+            "kind": "stop",
+            "process_name": "AndrowsVm",
+            "exec_path": "",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "vscode",
+            "kind": "start",
+            "process_name": "Code",
+            "exec_path": "F:\\slow_sw\\ai\\Microsoft VS Code\\Code.exe",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "ccswitch",
+            "kind": "start",
+            "process_name": "cc-switch",
+            "exec_path": "F:\\slow_sw\\ai\\ccswitch\\cc-switch.exe",
+            "delay_seconds": 120,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "Proxifier",
+            "kind": "start",
+            "process_name": "Proxifier",
+            "exec_path": "F:\\slow_sw\\tools\\Proxifier\\Proxifier.exe",
+            "delay_seconds": 30,
+            "enabled": true,
+            "gate_message": ""
+          }
+        ]
+      },
+      "offwork_mode": {
+        "name": "offwork",
+        "actions": [
+          {
+            "name": "vscode",
+            "kind": "save_stop",
+            "process_name": "Code",
+            "exec_path": "F:\\slow_sw\\ai\\Microsoft VS Code\\Code.exe",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "ccswitch",
+            "kind": "stop",
+            "process_name": "cc-switch",
+            "exec_path": "F:\\slow_sw\\ai\\ccswitch\\cc-switch.exe",
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "onedrive",
+            "kind": "start",
+            "process_name": "OneDrive",
+            "exec_path": "%LOCALAPPDATA%\\Microsoft\\OneDrive\\OneDrive.exe",
+            "run_as_admin": false,
+            "delay_seconds": 0,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "workbuddy",
+            "kind": "start",
+            "process_name": "WorkBuddy",
+            "exec_path": "F:\\slow_sw\\ai\\WorkBuddy\\WorkBuddy.exe",
+            "delay_seconds": 120,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "shadowbot",
+            "kind": "start",
+            "process_name": "ShadowBot.Shell",
+            "exec_path": "F:\\slow_sw\\auto\\yingdao\\shadowbot-6.0.30\\ShadowBot.Shell.exe",
+            "delay_seconds": 240,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "qclaw",
+            "kind": "start",
+            "process_name": "QClaw",
+            "exec_path": "F:\\slow_sw\\ai\\qclaw\\QClaw.exe",
+            "delay_seconds": 360,
+            "enabled": true,
+            "gate_message": ""
+          },
+          {
+            "name": "dangdang-reader",
+            "kind": "start",
+            "process_name": "Androws",
+            "exec_path": "D:\\fast_sw\\auto\\Androws\\Application\\AndrowsLauncher.exe",
+            "args": [
+              "--from",
+              "2",
+              "--launch-pkg-name",
+              "com.dangdang.reader",
+              "--launch-proc-name",
+              "Androws.exe"
+            ],
+            "delay_seconds": 480,
+            "enabled": true,
+            "gate_message": ""
+          }
+        ]
+      }
+    }
+  }
+}
